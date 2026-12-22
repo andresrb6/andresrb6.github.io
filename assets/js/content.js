@@ -29,8 +29,6 @@ window.CONTENT = {
       lead: "Sóc l'Andrés Roldán, Responsable de Màrqueting Digital. Estratègia, analítica, email marketing, continguts i funnel de conversió en entorns B2B i B2C.",
       ctaPortfolio: "Veure projectes",
       ctaContact: "Contacte",
-      photoAlt: "Espai reservat per a la foto de l'Andrés Roldán",
-      photoPending: "Foto properament",
       float1: "Data-driven",
       float2: "Funnel & leads",
       facts: [
@@ -129,12 +127,11 @@ window.CONTENT = {
     portfolio: {
       kicker: "Projectes",
       title: "Projectes destacats",
-      intro: "Projectes que lidero com a Responsable de Màrqueting Digital a Tecnotrip. Cadascun segueix la mateixa trajectòria: auditoria, execució i mesura.",
+      intro: "Projecte que lidero com a Responsable de Màrqueting Digital a Tecnotrip, en tres fases: auditoria, execució i mesura.",
       problem: "Problema",
       result: "Resultat",
       execution: "Execució",
-      viewCase: "Veure cas complet",
-      soon: "Cas en preparació"
+      viewCase: "Veure cas complet"
     },
     cases: {
       caseStudy: "Cas d'estudi",
@@ -208,8 +205,6 @@ window.CONTENT = {
       lead: "Soy Andrés Roldán, Responsable de Marketing Digital. Estrategia, analítica, email marketing, contenidos y funnel de conversión en entornos B2B y B2C.",
       ctaPortfolio: "Ver proyectos",
       ctaContact: "Contacto",
-      photoAlt: "Espacio reservado para la foto de Andrés Roldán",
-      photoPending: "Foto próximamente",
       float1: "Data-driven",
       float2: "Funnel & leads",
       facts: [
@@ -308,12 +303,11 @@ window.CONTENT = {
     portfolio: {
       kicker: "Proyectos",
       title: "Proyectos destacados",
-      intro: "Proyectos que lidero como Responsable de Marketing Digital en Tecnotrip. Cada uno sigue la misma trayectoria: auditoría, ejecución y medición.",
+      intro: "Proyecto que lidero como Responsable de Marketing Digital en Tecnotrip, en tres fases: auditoría, ejecución y medición.",
       problem: "Problema",
       result: "Resultado",
       execution: "Ejecución",
-      viewCase: "Ver caso completo",
-      soon: "Caso en preparación"
+      viewCase: "Ver caso completo"
     },
     cases: {
       caseStudy: "Caso de estudio",
@@ -387,8 +381,6 @@ window.CONTENT = {
       lead: "I'm Andrés Roldán, Digital Marketing Manager. Strategy, analytics, email marketing, content and conversion funnels across B2B and B2C.",
       ctaPortfolio: "See projects",
       ctaContact: "Contact",
-      photoAlt: "Placeholder for Andrés Roldán's photo",
-      photoPending: "Photo coming soon",
       float1: "Data-driven",
       float2: "Funnel & leads",
       facts: [
@@ -487,12 +479,11 @@ window.CONTENT = {
     portfolio: {
       kicker: "Projects",
       title: "Featured projects",
-      intro: "Projects I lead as Digital Marketing Manager at Tecnotrip. Each one follows the same path: audit, execution and measurement.",
+      intro: "A project I lead as Digital Marketing Manager at Tecnotrip, in three phases: audit, execution and measurement.",
       problem: "Problem",
       result: "Result",
       execution: "Execution",
-      viewCase: "View full case",
-      soon: "Case in progress"
+      viewCase: "View full case"
     },
     cases: {
       caseStudy: "Case study",

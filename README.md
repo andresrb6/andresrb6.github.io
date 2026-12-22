@@ -30,7 +30,7 @@ Todo el contenido de los casos está en `data/casos.json`; para rellenar KPIs so
 
 - `null` se muestra como **[PENDIENTE]** y `"measuring"` como **En medición** (en el idioma activo).
 - `status`: `audit_done` (Auditoría completada), `in_progress` (En ejecución) o `measured` (Resultados medidos).
-- `published: false`: la tarjeta aparece como "Caso en preparación", sin enlace ni enlace desde el CV.
+- `published: false`: el caso no aparece en la web (ni tarjeta, ni enlace desde el CV). Si solo hay un caso publicado, su tarjeta ocupa todo el ancho.
 - `cv.bullet`: posición (empezando en 0) del logro de Tecnotrip en el CV que enlaza con el caso.
 - Los textos van en `{ "es", "ca", "en" }`.
 
