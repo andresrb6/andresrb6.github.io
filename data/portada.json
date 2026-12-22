@@ -1,0 +1,617 @@
+{
+  "meta": {
+    "titol": {
+      "ca": "Andrés Roldán. Especialista en màrqueting digital i IA",
+      "es": "Andrés Roldán. Especialista en marketing digital e IA",
+      "en": "Andrés Roldán. Digital marketing and AI specialist"
+    },
+    "descripcio": {
+      "ca": "Analítica, email marketing, CRM, SEO i automatització amb IA per a una empresa industrial B2B.",
+      "es": "Analítica, email marketing, CRM, SEO y automatización con IA para una empresa industrial B2B.",
+      "en": "Analytics, email marketing, CRM, SEO and AI automation for a B2B industrial company."
+    }
+  },
+  "nom": "Andrés Roldán",
+  "menu": {
+    "etiqueta": {
+      "ca": "Principal",
+      "es": "Principal",
+      "en": "Main"
+    },
+    "idioma": {
+      "ca": "Idioma",
+      "es": "Idioma",
+      "en": "Language"
+    }
+  },
+  "inici": {
+    "titol": {
+      "ca": [
+        "Especialista en",
+        "màrqueting digital",
+        "i IA"
+      ],
+      "es": [
+        "Especialista en",
+        "marketing digital",
+        "e IA"
+      ],
+      "en": [
+        "Digital marketing",
+        "and AI specialist"
+      ]
+    },
+    "qui": {
+      "ca": "Andrés Roldán, responsable de màrqueting digital a Tecnotrip.",
+      "es": "Andrés Roldán, responsable de marketing digital en Tecnotrip.",
+      "en": "Andrés Roldán, digital marketing manager at Tecnotrip."
+    },
+    "text": {
+      "ca": "Analítica, email marketing, CRM, SEO i automatització amb IA per a una empresa industrial B2B. Doble grau en ADE i Màrqueting i Comunicació Digital.",
+      "es": "Analítica, email marketing, CRM, SEO y automatización con IA para una empresa industrial B2B. Doble grado en ADE y Marketing y Comunicación Digital.",
+      "en": "Analytics, email marketing, CRM, SEO and AI automation for a B2B industrial company. Double degree in Business Administration and Marketing & Digital Communication."
+    },
+    "enllacos": [
+      {
+        "text": {
+          "ca": "Baixa el CV",
+          "es": "Descargar el CV",
+          "en": "Download CV"
+        },
+        "fitxer": "assets/docs/CV_Andres_Roldan_ES_2026.pdf"
+      },
+      {
+        "text": "LinkedIn",
+        "url": "https://www.linkedin.com/in/andres-roldan-baldo-marketing-empresa"
+      }
+    ]
+  },
+  "projectes": {
+    "titol": {
+      "ca": "Projectes",
+      "es": "Proyectos",
+      "en": "Projects"
+    },
+    "email": {
+      "titol": "Email marketing",
+      "text": {
+        "ca": "Neteja i segmentació de la base de dades per millorar l’entrega de les campanyes.",
+        "es": "Limpieza y segmentación de la base de datos para mejorar la entrega de las campañas.",
+        "en": "Database clean-up and segmentation to improve campaign delivery."
+      },
+      "xifra": {
+        "ca": "0,9 %",
+        "es": "0,9 %",
+        "en": "0.9%"
+      },
+      "peu": {
+        "ca": "de taxa de rebot. Abans era del 18,8 %.",
+        "es": "de tasa de rebote. Antes era del 18,8 %.",
+        "en": "bounce rate, down from 18.8%."
+      },
+      "blocs": [
+        {
+          "total": 1000,
+          "marcats": 188,
+          "text": {
+            "ca": "Jul–set: 188 rebots per cada 1.000 enviaments",
+            "es": "Jul–sep: 188 rebotes por cada 1.000 envíos",
+            "en": "Jul–Sep: 188 bounces per 1,000 emails sent"
+          }
+        },
+        {
+          "total": 1000,
+          "marcats": 9,
+          "text": {
+            "ca": "Oct–nov: 9 rebots per cada 1.000 enviaments",
+            "es": "Oct–nov: 9 rebotes por cada 1.000 envíos",
+            "en": "Oct–Nov: 9 bounces per 1,000 emails sent"
+          }
+        }
+      ]
+    },
+    "geo": {
+      "titol": {
+        "ca": "Visibilitat en assistents d’IA (GEO)",
+        "es": "Visibilidad en asistentes de IA (GEO)",
+        "en": "Visibility in AI assistants (GEO)"
+      },
+      "files": [
+        {
+          "nom": "ChatGPT",
+          "total": 27,
+          "marcats": 19,
+          "valor": {
+            "ca": "19 de 27",
+            "es": "19 de 27",
+            "en": "19 of 27"
+          }
+        },
+        {
+          "nom": "Gemini",
+          "total": 27,
+          "marcats": 8,
+          "valor": {
+            "ca": "8 de 27",
+            "es": "8 de 27",
+            "en": "8 of 27"
+          }
+        },
+        {
+          "nom": "Perplexity",
+          "total": 27,
+          "marcats": 8,
+          "valor": {
+            "ca": "8 de 27",
+            "es": "8 de 27",
+            "en": "8 of 27"
+          }
+        },
+        {
+          "nom": {
+            "ca": "Claude, cerca web",
+            "es": "Claude, búsqueda web",
+            "en": "Claude, web search"
+          },
+          "total": 27,
+          "marcats": 3,
+          "valor": {
+            "ca": "3 de 27",
+            "es": "3 de 27",
+            "en": "3 of 27"
+          }
+        }
+      ],
+      "text": {
+        "ca": "Tecnotrip surt en el 35 % de les 108 respostes analitzades, més que cap competidor.",
+        "es": "Tecnotrip aparece en el 35 % de las 108 respuestas analizadas, más que ningún competidor.",
+        "en": "Tecnotrip appears in 35% of the 108 answers analysed, more than any competitor."
+      }
+    },
+    "ia": {
+      "titol": {
+        "ca": "Automatització amb IA",
+        "es": "Automatización con IA",
+        "en": "AI automation"
+      },
+      "llista": [
+        {
+          "ca": "Auditoria GA4",
+          "es": "Auditoría GA4",
+          "en": "GA4 audit"
+        },
+        {
+          "ca": "Auditoria Search Console",
+          "es": "Auditoría Search Console",
+          "en": "Search Console audit"
+        },
+        {
+          "ca": "Mètriques de mailing",
+          "es": "Métricas de mailing",
+          "en": "Email campaign metrics"
+        },
+        {
+          "ca": "Atribució de leads",
+          "es": "Atribución de leads",
+          "en": "Lead attribution"
+        },
+        {
+          "ca": "Blog SEO en tres idiomes",
+          "es": "Blog SEO en tres idiomas",
+          "en": "SEO blog in three languages"
+        },
+        {
+          "ca": "Segmentació de newsletters",
+          "es": "Segmentación de newsletters",
+          "en": "Newsletter segmentation"
+        }
+      ],
+      "text": {
+        "ca": "15 skills pròpies creades per a Claude i un sistema de 14 agents en fase de disseny.",
+        "es": "15 skills propias creadas para Claude y un sistema de 14 agentes en fase de diseño.",
+        "en": "15 custom skills built for Claude and a system of 14 agents at the design stage."
+      }
+    },
+    "crm": {
+      "titol": {
+        "ca": "Analítica i CRM",
+        "es": "Analítica y CRM",
+        "en": "Analytics and CRM"
+      },
+      "text": {
+        "ca": "Mesura de leads a GA4 i implantació de Zoho CRM. Cada consulta del formulari web hi entra amb el seu origen.",
+        "es": "Medición de leads en GA4 e implantación de Zoho CRM. Cada consulta del formulario web llega al CRM con su origen.",
+        "en": "Lead measurement in GA4 and Zoho CRM rollout. Every enquiry from the website form reaches the CRM with its source."
+      },
+      "diagrama": {
+        "descripcio": {
+          "ca": "Formulari web → Tag Manager → GA4, i Formulari web → Make → Zoho CRM",
+          "es": "Formulario web → Tag Manager → GA4, y Formulario web → Make → Zoho CRM",
+          "en": "Website form → Tag Manager → GA4, and Website form → Make → Zoho CRM"
+        },
+        "origen": {
+          "nom": {
+            "ca": "Formulari web",
+            "es": "Formulario web",
+            "en": "Website form"
+          },
+          "detall": {
+            "ca": "9 camps ocults: UTM, referrer, ga_client_id",
+            "es": "9 campos ocultos: UTM, referrer, ga_client_id",
+            "en": "9 hidden fields: UTM, referrer, ga_client_id"
+          }
+        },
+        "camins": [
+          [
+            {
+              "nom": "Tag Manager",
+              "detall": "dataLayer"
+            },
+            {
+              "nom": "GA4",
+              "detall": "generate_lead"
+            }
+          ],
+          [
+            {
+              "nom": "Make",
+              "detall": {
+                "ca": "webhook i avís de duplicats",
+                "es": "webhook y aviso de duplicados",
+                "en": "webhook and duplicate alert"
+              }
+            },
+            {
+              "nom": "Zoho CRM",
+              "detall": {
+                "ca": "lead amb origen",
+                "es": "lead con origen",
+                "en": "lead with source"
+              }
+            }
+          ]
+        ]
+      }
+    },
+    "mercats": {
+      "titol": {
+        "ca": "Prospecció de mercats",
+        "es": "Prospección de mercados",
+        "en": "Market research"
+      },
+      "trams": [
+        2,
+        18,
+        15
+      ],
+      "text": {
+        "ca": "Anàlisi de 35 empreses de tres països: 2 encaixen, 18 són possibles i 15 descartades.",
+        "es": "Análisis de 35 empresas de tres países: 2 encajan, 18 son posibles y 15 descartadas.",
+        "en": "Analysis of 35 companies in three countries: 2 are a fit, 18 are possible and 15 were ruled out."
+      }
+    }
+  },
+  "destacat": {
+    "titol": "Email marketing",
+    "apartats": [
+      {
+        "titol": {
+          "ca": "Situació inicial",
+          "es": "Situación inicial",
+          "en": "Starting point"
+        },
+        "text": {
+          "ca": "El 18,8 % dels correus no arribava i hi havia contactes duplicats en dos idiomes.",
+          "es": "El 18,8 % de los correos no llegaba y había contactos duplicados en dos idiomas.",
+          "en": "18.8% of emails were not delivered, and there were duplicate contacts in two languages."
+        }
+      },
+      {
+        "titol": {
+          "ca": "Què vaig fer",
+          "es": "Qué hice",
+          "en": "What I did"
+        },
+        "text": {
+          "ca": "Auditoria de campanyes, validació de la base amb ZeroBounce, llista de supressió i segmentació per idioma i tipus de client.",
+          "es": "Auditoría de campañas, validación de la base con ZeroBounce, lista de supresión y segmentación por idioma y tipo de cliente.",
+          "en": "Campaign audit, database validation with ZeroBounce, suppression list and segmentation by language and customer type."
+        }
+      },
+      {
+        "titol": {
+          "ca": "Punt de millora",
+          "es": "Punto de mejora",
+          "en": "Still to improve"
+        },
+        "text": {
+          "ca": "La taxa de clics s’ha doblat, però encara és per sota del 2–3 % de referència.",
+          "es": "La tasa de clics se ha duplicado, pero todavía está por debajo del 2–3 % de referencia.",
+          "en": "The click rate has doubled, but it is still below the 2–3% benchmark."
+        }
+      }
+    ],
+    "taula": {
+      "cap": [
+        {
+          "ca": "Resultats de 2026",
+          "es": "Resultados de 2026",
+          "en": "2026 results"
+        },
+        {
+          "ca": "Jul–set",
+          "es": "Jul–sep",
+          "en": "Jul–Sep"
+        },
+        {
+          "ca": "Oct–nov",
+          "es": "Oct–nov",
+          "en": "Oct–Nov"
+        }
+      ],
+      "files": [
+        {
+          "nom": {
+            "ca": "Taxa de rebot",
+            "es": "Tasa de rebote",
+            "en": "Bounce rate"
+          },
+          "valors": [
+            {
+              "ca": "18,8 %",
+              "es": "18,8 %",
+              "en": "18.8%"
+            },
+            {
+              "ca": "0,9 %",
+              "es": "0,9 %",
+              "en": "0.9%"
+            }
+          ],
+          "principal": true
+        },
+        {
+          "nom": {
+            "ca": "Baixes i rebot dur",
+            "es": "Bajas y rebote duro",
+            "en": "Unsubscribes and hard bounces"
+          },
+          "valors": [
+            {
+              "ca": "4,58 %",
+              "es": "4,58 %",
+              "en": "4.58%"
+            },
+            {
+              "ca": "0,76 %",
+              "es": "0,76 %",
+              "en": "0.76%"
+            }
+          ]
+        },
+        {
+          "nom": {
+            "ca": "Taxa de clics reals",
+            "es": "Tasa de clics reales",
+            "en": "Human click rate"
+          },
+          "valors": [
+            {
+              "ca": "0,45 %",
+              "es": "0,45 %",
+              "en": "0.45%"
+            },
+            {
+              "ca": "0,98 %",
+              "es": "0,98 %",
+              "en": "0.98%"
+            }
+          ]
+        }
+      ]
+    },
+    "clics": {
+      "total": 4412,
+      "reals": 868,
+      "descripcio": {
+        "ca": "4.412 clics registrats, dels quals 868 són de persones",
+        "es": "4.412 clics registrados, de los que 868 son de personas",
+        "en": "4,412 recorded clicks, 868 of them from people"
+      },
+      "tots": {
+        "titol": {
+          "ca": "4.412 clics registrats",
+          "es": "4.412 clics registrados",
+          "en": "4,412 recorded clicks"
+        },
+        "text": {
+          "ca": "Cada quadrat és un clic a les newsletters de 2026. En rosa, els de persones.",
+          "es": "Cada cuadrado es un clic en las newsletters de 2026. En rosa, los de personas.",
+          "en": "Each square is a click in the 2026 newsletters. In pink, clicks from people."
+        },
+        "boto": {
+          "ca": "Mostra només els reals",
+          "es": "Mostrar solo los reales",
+          "en": "Show only human clicks"
+        }
+      },
+      "nomesReals": {
+        "titol": {
+          "ca": "868 clics de persones",
+          "es": "868 clics de personas",
+          "en": "868 clicks from people"
+        },
+        "text": {
+          "ca": "Els altres 3.544 els van fer filtres antispam. Sense aquesta correcció, el rendiment de les campanyes sortia inflat.",
+          "es": "Los otros 3.544 los hicieron filtros antispam. Sin esta corrección, el rendimiento de las campañas salía inflado.",
+          "en": "The other 3,544 came from anti-spam filters. Without this correction, campaign performance looked inflated."
+        },
+        "boto": {
+          "ca": "Mostra tots els clics",
+          "es": "Mostrar todos los clics",
+          "en": "Show all clicks"
+        }
+      }
+    }
+  },
+  "experiencia": {
+    "titol": {
+      "ca": "Experiència",
+      "es": "Experiencia",
+      "en": "Experience"
+    },
+    "files": [
+      {
+        "titol": {
+          "ca": "Responsable de Màrqueting Digital",
+          "es": "Responsable de Marketing Digital",
+          "en": "Digital Marketing Manager"
+        },
+        "lloc": {
+          "ca": "Tecnotrip, maquinària industrial B2B",
+          "es": "Tecnotrip, maquinaria industrial B2B",
+          "en": "Tecnotrip, B2B industrial machinery"
+        },
+        "dates": [
+          {
+            "ca": "Set. 2026 – actualitat",
+            "es": "Sept. 2026 – actualidad",
+            "en": "Sept 2026 – present"
+          },
+          {
+            "ca": "Pràctiques: juny 2025 – ag. 2026",
+            "es": "Prácticas: junio 2025 – ag. 2026",
+            "en": "Internship: June 2025 – Aug 2026"
+          }
+        ],
+        "text": {
+          "ca": "Responsable de la web, l’email, les xarxes, l’analítica i el CRM. Auditoria inicial de tots els canals i pla d’acció amb objectius i KPI.",
+          "es": "Responsable de la web, el email, las redes, la analítica y el CRM. Auditoría inicial de todos los canales y plan de acción con objetivos y KPI.",
+          "en": "In charge of the website, email, social media, analytics and CRM. Initial audit of every channel and an action plan with goals and KPIs."
+        }
+      },
+      {
+        "titol": {
+          "ca": "Becari de Màrqueting Digital",
+          "es": "Becario de Marketing Digital",
+          "en": "Digital Marketing Intern"
+        },
+        "lloc": "Grifoll Print Solutions",
+        "dates": [
+          {
+            "ca": "Gener – juny 2025",
+            "es": "Enero – junio 2025",
+            "en": "January – June 2025"
+          }
+        ],
+        "text": {
+          "ca": "Suport en la integració de HubSpot, benchmarking competitiu i optimització de marketplaces B2B.",
+          "es": "Apoyo en la integración de HubSpot, benchmarking competitivo y optimización de marketplaces B2B.",
+          "en": "Support with the HubSpot integration, competitive benchmarking and B2B marketplace optimisation."
+        }
+      },
+      {
+        "titol": {
+          "ca": "Tècnic de Màrqueting i Administració",
+          "es": "Técnico de Marketing y Administración",
+          "en": "Marketing and Administration Specialist"
+        },
+        "lloc": "GoSailingBCN",
+        "dates": [
+          "2022 – 2024"
+        ],
+        "text": {
+          "ca": "Gestió de les xarxes socials i de campanyes SEM per captar clients.",
+          "es": "Gestión de las redes sociales y de campañas SEM para captar clientes.",
+          "en": "Management of social media and SEM campaigns to attract customers."
+        }
+      },
+      {
+        "titol": {
+          "ca": "Doble grau en ADE i Màrqueting i Comunicació Digital",
+          "es": "Doble grado en ADE y Marketing y Comunicación Digital",
+          "en": "Double degree in Business Administration and Marketing & Digital Communication"
+        },
+        "lloc": "Euncet Business School, UPC",
+        "dates": [
+          "2021 – 2025"
+        ],
+        "text": {
+          "ca": "Català i castellà, natius. Anglès, B2.",
+          "es": "Catalán y castellano, nativos. Inglés, B2.",
+          "en": "Catalan and Spanish, native. English, B2."
+        }
+      }
+    ]
+  },
+  "eines": {
+    "titol": {
+      "ca": "Eines",
+      "es": "Herramientas",
+      "en": "Tools"
+    },
+    "grups": [
+      {
+        "titol": {
+          "ca": "Analítica",
+          "es": "Analítica",
+          "en": "Analytics"
+        },
+        "text": "Google Analytics 4, Tag Manager, Search Console, Looker Studio"
+      },
+      {
+        "titol": {
+          "ca": "Email i CRM",
+          "es": "Email y CRM",
+          "en": "Email and CRM"
+        },
+        "text": "Mailchimp, Zoho CRM, HubSpot, ZeroBounce"
+      },
+      {
+        "titol": {
+          "ca": "IA i automatització",
+          "es": "IA y automatización",
+          "en": "AI and automation"
+        },
+        "text": "Claude, Claude Code, Make"
+      },
+      {
+        "titol": {
+          "ca": "Web, contingut i disseny",
+          "es": "Web, contenido y diseño",
+          "en": "Web, content and design"
+        },
+        "text": "WordPress, Canva, Affinity, DaVinci Resolve"
+      }
+    ]
+  },
+  "contacte": {
+    "titol": {
+      "ca": "Contacte",
+      "es": "Contacto",
+      "en": "Contact"
+    },
+    "enllacos": [
+      {
+        "text": {
+          "ca": "Escriu-me",
+          "es": "Escríbeme",
+          "en": "Email me"
+        },
+        "url": "mailto:andresroldan.rb6@gmail.com"
+      },
+      {
+        "text": "LinkedIn",
+        "url": "https://www.linkedin.com/in/andres-roldan-baldo-marketing-empresa"
+      },
+      {
+        "text": {
+          "ca": "Baixa el CV",
+          "es": "Descargar el CV",
+          "en": "Download CV"
+        },
+        "fitxer": "assets/docs/CV_Andres_Roldan_ES_2026.pdf"
+      }
+    ]
+  }
+}
