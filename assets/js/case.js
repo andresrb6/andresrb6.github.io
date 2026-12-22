@@ -2,10 +2,6 @@
  * Plantilla de página de caso de estudio (un solo layout para todos los casos).
  * Cada casos/<id>.html solo define sus metadatos SEO y <body data-case="<id>">;
  * el contenido sale de data/casos.json.
- *
- * CONFIDENCIAL: las capturas y cifras absolutas de GA4, Search Console y Brevo
- * deben anonimizarse o mostrarse como variaciones porcentuales antes de
- * publicar, y hay que pedir el visto bueno a la dirección de Tecnotrip.
  */
 (function () {
   "use strict";

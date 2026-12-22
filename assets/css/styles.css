@@ -327,6 +327,8 @@ a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--sec, var(
 .skill-icon { display: none; }
 .skill-card h3 { font-size: var(--t-h-sm); letter-spacing: -0.02em; }
 .skill-card .chip { background: var(--sec); color: var(--on-sec); }
+.skill-card .chip a { text-decoration: none; }
+.skill-card .chip a:hover { text-decoration: underline; text-decoration-color: currentColor; }
 .soft { margin-top: 16px; padding: 24px; border-radius: var(--r); background: var(--paper); }
 .soft h3 { font-size: var(--t-h-sm); letter-spacing: -0.02em; margin-bottom: 16px; }
 .chips--soft .chip { background: transparent; border: 1.5px solid var(--sec); padding: 4.5px 12.5px; }

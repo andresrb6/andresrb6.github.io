@@ -61,18 +61,18 @@ window.CONTENT = {
           start: "Juny 2025",
           end: null,
           bullets: [
-            "Disseny i posada en marxa del pla estratègic de màrqueting digital i del full de ruta operatiu, amb objectius, KPIs i reporting periòdic a Direcció.",
-            "Anàlisi del rendiment dels canals digitals (web, email i xarxes socials) per detectar oportunitats de millora i prioritzar accions segons el seu impacte.",
-            "Redisseny del funnel de conversió: captació, nurturing i conversió de leads amb contingut de valor, formularis i automatitzacions.",
-            "Definició del model de mesura: esdeveniments de conversió, UTMs i quadres de comandament a Google Analytics 4 i Looker Studio.",
-            "Gestió i optimització de l'email marketing: qualitat i segmentació de la base de dades, automatitzacions, lliurabilitat i compliment del RGPD.",
-            "Planificació i execució del màrqueting de fires: disseny de l'espai i la gràfica, campanyes d'invitació, contingut en directe i captació de leads.",
-            "Creació de continguts: newsletters, articles de blog SEO, publicacions i vídeo per a LinkedIn i Instagram, material gràfic i de marca.",
-            "Suport en la prospecció de mercats internacionals."
+            "Màrqueting digital de l'empresa de principi a fi: web, SEO i visibilitat a la IA, email, analítica i continguts.",
+            "Neteja i segmentació de la base d'email: el rebot passa del 18,8 % al 0,9 % (Mailchimp, jul–set contra oct–nov de 2026).",
+            "Sistema de mesura de leads: formularis amb origen, GA4, Tag Manager i Looker Studio.",
+            "Implantació de Zoho CRM: selecció, pilot, configuració, càrrega de dades i primeres sessions de formació.",
+            "Automatitzacions i procediments amb IA per a auditories, continguts i segmentació.",
+            "Prospecció de mercats: demanda per país, competència i canal d'entrada.",
+            "Fires: gràfica de l'estand, contingut i captació a Alimentaria FoodTech 2026."
           ],
           tags: ["Estratègia", "GA4", "Looker Studio", "Email", "Fires"]
         },
         {
+          id: "exp-grifoll",
           role: "Becari de Màrqueting Digital",
           company: "Grifoll Print Solutions",
           place: "Rubí, Barcelona",
@@ -86,13 +86,14 @@ window.CONTENT = {
           tags: ["HubSpot", "WordPress", "Benchmarking", "B2B"]
         },
         {
+          id: "exp-gosailing",
           role: "Tècnic de Màrqueting i Administració",
           company: "GoSailingBCN",
           place: "Barcelona",
           start: "2022",
           end: "2024",
           bullets: [
-            "Gestió autònoma de les xarxes socials de la marca, amb creixement de la comunitat i de l'engagement orgànic.",
+            "Gestió autònoma de les xarxes socials de la marca.",
             "Disseny i seguiment de campanyes SEM de captació de clients al sector nàutic.",
             "Coordinació de proveïdors, reserves, pressupostos i documentació comercial en entorn B2C."
           ],
@@ -116,11 +117,11 @@ window.CONTENT = {
       softTitle: "Soft skills",
       groups: [
         { icon: "target", title: "Estratègia digital", items: ["Planificació estratègica", "Funnel i lead generation", "Growth marketing", "Màrqueting de continguts", "B2B i B2C"] },
-        { icon: "mail", title: "Email marketing i CRM", items: ["Mailchimp", "Brevo", "HubSpot", "Segmentació", "Automatitzacions", "Nurturing", "Lliurabilitat", "RGPD"] },
-        { icon: "chart", title: "Analítica i dades", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Tableau", "Power BI", "Pla de mesura", "Key events", "UTMs"] },
+        { icon: "mail", title: "Email marketing i CRM", items: ["Mailchimp", "Zoho CRM", "HubSpot", "Segmentació", "Automatitzacions", "Nurturing", "Lliurabilitat", "RGPD"] },
+        { icon: "chart", title: "Analítica i dades", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Pla de mesura", "Key events", "UTMs"] },
         { icon: "funnel", title: "SEO i paid", items: ["SEO on-page", "SEO de continguts", "Google Ads (cerca)", "Google Tag Manager"] },
         { icon: "spark", title: "Contingut i disseny", items: ["Canva", "Affinity Designer", "Affinity Publisher", "DaVinci Resolve", "Vídeo per a xarxes"] },
-        { icon: "event", title: "Web i ofimàtica", items: ["WordPress", "Excel avançat", "PowerPoint", "Word", "Microsoft 365"] }
+        { icon: "event", title: "Web, IA i ofimàtica", items: ["WordPress", "Claude", "Claude Code", "Make", "Excel avançat", "Microsoft 365"] }
       ],
       soft: ["Pensament analític", "Autonomia", "Orientació a resultats", "Comunicació amb Direcció", "Adaptabilitat", "Gestió del temps"]
     },
@@ -237,18 +238,18 @@ window.CONTENT = {
           start: "Jun. 2025",
           end: null,
           bullets: [
-            "Diseño y puesta en marcha del plan estratégico de marketing digital y de su hoja de ruta operativa, con objetivos, KPIs y reporting periódico a Dirección.",
-            "Análisis del rendimiento de los canales digitales (web, email y redes sociales) para detectar oportunidades de mejora y priorizar acciones según su impacto.",
-            "Rediseño del funnel de conversión: captación, nurturing y conversión de leads mediante contenido de valor, formularios y automatizaciones.",
-            "Definición del modelo de medición: eventos de conversión, UTMs y cuadros de mando en Google Analytics 4 y Looker Studio.",
-            "Gestión y optimización del email marketing: calidad y segmentación de la base de datos, automatizaciones, entregabilidad y cumplimiento del RGPD.",
-            "Planificación y ejecución del marketing de ferias: diseño del espacio y la gráfica, campañas de invitación, contenido en directo y captación de leads.",
-            "Creación de contenidos: newsletters, artículos de blog SEO, publicaciones y vídeo para LinkedIn e Instagram, material gráfico y de marca.",
-            "Apoyo en la prospección de mercados internacionales."
+            "Marketing digital de la empresa de principio a fin: web, SEO y visibilidad en la IA, email, analítica y contenidos.",
+            "Limpieza y segmentación de la base de email: el rebote pasa del 18,8 % al 0,9 % (Mailchimp, jul–sep frente a oct–nov de 2026).",
+            "Sistema de medición de leads: formularios con origen, GA4, Tag Manager y Looker Studio.",
+            "Implantación de Zoho CRM: selección, piloto, configuración, carga de datos y primeras sesiones de formación.",
+            "Automatizaciones y procedimientos con IA para auditorías, contenidos y segmentación.",
+            "Prospección de mercados: demanda por país, competencia y canal de entrada.",
+            "Ferias: gráfica del estand, contenido y captación en Alimentaria FoodTech 2026."
           ],
           tags: ["Estrategia", "GA4", "Looker Studio", "Email", "Ferias"]
         },
         {
+          id: "exp-grifoll",
           role: "Becario de Marketing Digital",
           company: "Grifoll Print Solutions",
           place: "Rubí, Barcelona",
@@ -262,13 +263,14 @@ window.CONTENT = {
           tags: ["HubSpot", "WordPress", "Benchmarking", "B2B"]
         },
         {
+          id: "exp-gosailing",
           role: "Técnico de Marketing y Administración",
           company: "GoSailingBCN",
           place: "Barcelona",
           start: "2022",
           end: "2024",
           bullets: [
-            "Gestión autónoma de las redes sociales de la marca, con crecimiento de la comunidad y del engagement orgánico.",
+            "Gestión autónoma de las redes sociales de la marca.",
             "Diseño y seguimiento de campañas SEM de captación de clientes en el sector náutico.",
             "Coordinación de proveedores, reservas, presupuestos y documentación comercial en entorno B2C."
           ],
@@ -292,11 +294,11 @@ window.CONTENT = {
       softTitle: "Soft skills",
       groups: [
         { icon: "target", title: "Estrategia digital", items: ["Planificación estratégica", "Funnel y lead generation", "Growth marketing", "Marketing de contenidos", "B2B y B2C"] },
-        { icon: "mail", title: "Email marketing y CRM", items: ["Mailchimp", "Brevo", "HubSpot", "Segmentación", "Automatizaciones", "Nurturing", "Entregabilidad", "RGPD"] },
-        { icon: "chart", title: "Analítica y datos", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Tableau", "Power BI", "Plan de medición", "Key events", "UTMs"] },
+        { icon: "mail", title: "Email marketing y CRM", items: ["Mailchimp", "Zoho CRM", "HubSpot", "Segmentación", "Automatizaciones", "Nurturing", "Entregabilidad", "RGPD"] },
+        { icon: "chart", title: "Analítica y datos", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Plan de medición", "Key events", "UTMs"] },
         { icon: "funnel", title: "SEO y paid", items: ["SEO on-page", "SEO de contenidos", "Google Ads (búsqueda)", "Google Tag Manager"] },
         { icon: "spark", title: "Contenido y diseño", items: ["Canva", "Affinity Designer", "Affinity Publisher", "DaVinci Resolve", "Vídeo para redes"] },
-        { icon: "event", title: "Web y ofimática", items: ["WordPress", "Excel avanzado", "PowerPoint", "Word", "Microsoft 365"] }
+        { icon: "event", title: "Web, IA y ofimática", items: ["WordPress", "Claude", "Claude Code", "Make", "Excel avanzado", "Microsoft 365"] }
       ],
       soft: ["Pensamiento analítico", "Autonomía", "Orientación a resultados", "Comunicación con Dirección", "Adaptabilidad", "Gestión del tiempo"]
     },
@@ -413,18 +415,18 @@ window.CONTENT = {
           start: "Jun 2025",
           end: null,
           bullets: [
-            "Designed and launched the digital marketing strategic plan and operational roadmap, with goals, KPIs and regular reporting to management.",
-            "Analysed digital channel performance (web, email and social) to spot improvement opportunities and prioritise actions by impact.",
-            "Redesigned the conversion funnel: lead acquisition, nurturing and conversion through valuable content, forms and automation.",
-            "Defined the measurement model: conversion events, UTMs and dashboards in Google Analytics 4 and Looker Studio.",
-            "Managed and optimised email marketing: database quality and segmentation, automation, deliverability and GDPR compliance.",
-            "Planned and ran trade-fair marketing: booth space and graphics, invitation campaigns, live social content and lead capture.",
-            "Created content: newsletters, SEO blog posts, LinkedIn and Instagram posts and video, graphic and brand assets.",
-            "Supported international market prospecting."
+            "The company's digital marketing from start to finish: website, SEO and AI visibility, email, analytics and content.",
+            "Email database clean-up and segmentation: the bounce rate went from 18.8% to 0.9% (Mailchimp, Jul–Sep vs. Oct–Nov 2026).",
+            "Lead measurement system: forms that record the source, GA4, Tag Manager and Looker Studio.",
+            "Zoho CRM rollout: selection, pilot, setup, data loading and first training sessions.",
+            "AI-assisted automations and procedures for audits, content and segmentation.",
+            "Market research: demand by country, competition and entry channel.",
+            "Trade fairs: booth graphics, content and lead capture at Alimentaria FoodTech 2026."
           ],
           tags: ["Strategy", "GA4", "Looker Studio", "Email", "Trade fairs"]
         },
         {
+          id: "exp-grifoll",
           role: "Digital Marketing Intern",
           company: "Grifoll Print Solutions",
           place: "Rubí, Barcelona",
@@ -438,13 +440,14 @@ window.CONTENT = {
           tags: ["HubSpot", "WordPress", "Benchmarking", "B2B"]
         },
         {
+          id: "exp-gosailing",
           role: "Marketing & Administration Specialist",
           company: "GoSailingBCN",
           place: "Barcelona",
           start: "2022",
           end: "2024",
           bullets: [
-            "Managed the brand's social media autonomously, growing the community and organic engagement.",
+            "Managed the brand's social media autonomously.",
             "Designed and monitored SEM campaigns to acquire customers in the nautical sector.",
             "Coordinated suppliers, bookings, quotes and sales documentation in a B2C environment."
           ],
@@ -468,11 +471,11 @@ window.CONTENT = {
       softTitle: "Soft skills",
       groups: [
         { icon: "target", title: "Digital strategy", items: ["Strategic planning", "Funnel & lead generation", "Growth marketing", "Content marketing", "B2B & B2C"] },
-        { icon: "mail", title: "Email marketing & CRM", items: ["Mailchimp", "Brevo", "HubSpot", "Segmentation", "Automation", "Nurturing", "Deliverability", "GDPR"] },
-        { icon: "chart", title: "Analytics & data", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Tableau", "Power BI", "Measurement plan", "Key events", "UTMs"] },
+        { icon: "mail", title: "Email marketing & CRM", items: ["Mailchimp", "Zoho CRM", "HubSpot", "Segmentation", "Automation", "Nurturing", "Deliverability", "GDPR"] },
+        { icon: "chart", title: "Analytics & data", items: ["Google Analytics 4", "Search Console", "Looker Studio", "Measurement plan", "Key events", "UTMs"] },
         { icon: "funnel", title: "SEO & paid", items: ["On-page SEO", "Content SEO", "Google Ads (search)", "Google Tag Manager"] },
         { icon: "spark", title: "Content & design", items: ["Canva", "Affinity Designer", "Affinity Publisher", "DaVinci Resolve", "Social video"] },
-        { icon: "event", title: "Web & office", items: ["WordPress", "Advanced Excel", "PowerPoint", "Word", "Microsoft 365"] }
+        { icon: "event", title: "Web, AI & office", items: ["WordPress", "Claude", "Claude Code", "Make", "Advanced Excel", "Microsoft 365"] }
       ],
       soft: ["Analytical thinking", "Autonomy", "Results orientation", "Communicating with management", "Adaptability", "Time management"]
     },
@@ -531,4 +534,26 @@ window.CONTENT = {
       email: "Email me"
     }
   }
+};
+
+// Competències: eina → feina on s'ha fet servir (id de l'experiència)
+window.TOOL_LINKS = {
+  "Mailchimp": "exp-tecnotrip",
+  "Zoho CRM": "exp-tecnotrip",
+  "HubSpot": "exp-grifoll",
+  "Google Analytics 4": "exp-tecnotrip",
+  "Search Console": "exp-tecnotrip",
+  "Looker Studio": "exp-tecnotrip",
+  "Google Tag Manager": "exp-tecnotrip",
+  "Google Ads (cerca)": "exp-gosailing",
+  "Google Ads (búsqueda)": "exp-gosailing",
+  "Google Ads (search)": "exp-gosailing",
+  "Canva": "exp-tecnotrip",
+  "Affinity Designer": "exp-tecnotrip",
+  "Affinity Publisher": "exp-tecnotrip",
+  "DaVinci Resolve": "exp-tecnotrip",
+  "WordPress": "exp-grifoll",
+  "Claude": "exp-tecnotrip",
+  "Claude Code": "exp-tecnotrip",
+  "Make": "exp-tecnotrip"
 };

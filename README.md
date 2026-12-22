@@ -32,13 +32,12 @@ Todo el contenido de los casos está en `data/casos.json`; para rellenar KPIs so
 - `status`: `audit_done` (Auditoría completada), `in_progress` (En ejecución) o `measured` (Resultados medidos).
 - `published: false`: el caso no aparece en la web (ni tarjeta, ni enlace desde el CV). Si solo hay un caso publicado, su tarjeta ocupa todo el ancho.
 - `cv.bullet`: posición (empezando en 0) del logro de Tecnotrip en el CV que enlaza con el caso.
+- `card.kpis`: tres KPIs de la tarjeta. `kpis[].target`: objetivo opcional (columna «Objetivo»).
 - Los textos van en `{ "es", "ca", "en" }`.
 
 **Publicar un caso nuevo:** copia `casos/seo-geo-ga4.html` como `casos/<id>.html`, cambia `data-case="<id>"` y los metadatos del `<head>` (title, description, canonical, og:*; en inglés), y pon `"published": true` en su entrada de `casos.json`, y adapta el bloque `application/ld+json` del `<head>` (url, name, description, keywords).
 
 Los datos estructurados (schema.org) de `index.html` describen a la persona (`Person`); cada caso los enlaza como `CreativeWork` con su autor. Si cambias de cargo o empresa, actualiza también ese bloque.
-
-> ⚠️ **Confidencialidad.** Las capturas y cifras absolutas de GA4, Search Console y Brevo deben **anonimizarse o mostrarse como variaciones porcentuales** antes de publicar, y hay que **pedir el visto bueno a la dirección de Tecnotrip**.
 
 > ℹ️ El CV en PDF (`assets/docs/`) no se actualiza solo: puede quedar desactualizado respecto a la web.
 
@@ -74,7 +73,7 @@ Fa servir el mateix marc (forma de 187px). Format recomanat: vertical 4:5, 760×
 
 ## Editar textos i idiomes
 
-Tots els textos són a `assets/js/content.js`. Cada idioma té les mateixes claus. L'idioma es tria amb el selector i es recorda al navegador. També es pot forçar per URL: `?lang=ca`, `?lang=es` o `?lang=en`.
+Tots els textos són a `assets/js/content.js`. `TOOL_LINKS` diu a quina feina porta cada eina de Competències. Cada idioma té les mateixes claus. L'idioma es tria amb el selector i es recorda al navegador. També es pot forçar per URL: `?lang=ca`, `?lang=es` o `?lang=en`.
 
 ## Provar en local
 
