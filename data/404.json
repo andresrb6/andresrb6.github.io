@@ -1,0 +1,20 @@
+{
+  "titol": "404",
+  "idiomes": [
+    {
+      "codi": "ca",
+      "text": "Aquesta pàgina no existeix.",
+      "enllac": "Inici"
+    },
+    {
+      "codi": "es",
+      "text": "Esta página no existe.",
+      "enllac": "Inicio"
+    },
+    {
+      "codi": "en",
+      "text": "This page doesn’t exist.",
+      "enllac": "Home"
+    }
+  ]
+}

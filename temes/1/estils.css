@@ -51,6 +51,10 @@ a { color: inherit; }
 .entrada > div { flex: 1 1 340px; max-width: 48ch; }
 .entrada .enllacos { gap: 15px 28px; margin-top: 20px; }
 
+/* 404 */
+.error { display: flex; flex-wrap: wrap; gap: 24px 64px; margin-top: clamp(28px, 3.6cqw, 56px); }
+.error a { display: inline-flex; align-items: center; min-width: 44px; min-height: 44px; font-weight: 600; text-underline-offset: 6px; }
+
 /* Projectes */
 .projectes { padding: clamp(24px, 2.4cqw, 36px) var(--marge) 0; }
 .projectes h2 { margin-bottom: clamp(28px, 3cqw, 44px); }

@@ -12,6 +12,39 @@
     }
   },
   "nom": "Andrés Roldán",
+  "persona": {
+    "nomComplet": "Andrés Roldán Baldó",
+    "carrec": {
+      "ca": "Responsable de Màrqueting Digital",
+      "es": "Responsable de Marketing Digital",
+      "en": "Digital Marketing Manager"
+    },
+    "empresa": "Tecnotrip",
+    "desDe": "2026-09",
+    "estudis": [
+      "Euncet Business School",
+      "Universitat Politècnica de Catalunya (UPC)"
+    ],
+    "especialitats": [
+      {
+        "ca": "Analítica",
+        "es": "Analítica",
+        "en": "Analytics"
+      },
+      "Email marketing",
+      "CRM",
+      "SEO",
+      "GEO",
+      {
+        "ca": "Automatització amb IA",
+        "es": "Automatización con IA",
+        "en": "AI automation"
+      }
+    ],
+    "perfils": [
+      "https://www.linkedin.com/in/andres-roldan-baldo-marketing-empresa"
+    ]
+  },
   "menu": {
     "etiqueta": {
       "ca": "Principal",

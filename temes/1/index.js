@@ -11,26 +11,42 @@ function enllacos(xs, c, classe) {
   return `<ul class="${classe}">` + xs.map((e) => `<li><a href="${esc(e.url || c.arrel + e.fitxer)}">${esc(e.text)}</a></li>`).join("") + "</ul>";
 }
 
-function document(c, { titol, descripcio }, cos) {
-  const { recursos } = c;
+function document(c, cos) {
+  const { recursos, meta: m } = c;
   return `<!doctype html>
 <html lang="${c.idioma}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${esc(titol)}</title>
-<meta name="description" content="${esc(descripcio)}">
+<title>${esc(m.titol)}</title>
+${m.url ? metadades(c, m) : '<meta name="robots" content="noindex">'}
 <meta name="theme-color" content="#A8C8E6">
 <link rel="icon" href="${c.arrel}assets/img/favicon.svg" type="image/svg+xml">
 <link rel="preload" href="${recursos}lletra/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="stylesheet" href="${recursos}estils.css">
-<script src="${recursos}clics.js" defer></script>
-</head>
+${m.dades ? `<script type="application/ld+json">${JSON.stringify(m.dades).replace(/</g, "\\u003c")}</script>\n` : ""}${cos.includes("data-clics") ? `<script src="${recursos}clics.js" defer></script>\n` : ""}</head>
 <body>
 ${cos}
 </body>
 </html>
 `;
+}
+
+function metadades(c, m) {
+  return `<meta name="description" content="${esc(m.descripcio)}">
+<link rel="canonical" href="${m.url}">
+${llista(m.alternatives, (a) => `<link rel="alternate" hreflang="${a.codi}" href="${a.url}">`)}
+<meta property="og:type" content="${m.tipus}">
+<meta property="og:site_name" content="${esc(c.d.nom)}">
+<meta property="og:locale" content="${{ ca: "ca_ES", es: "es_ES", en: "en_GB" }[c.idioma]}">
+<meta property="og:title" content="${esc(m.titol)}">
+<meta property="og:description" content="${esc(m.descripcio)}">
+<meta property="og:url" content="${m.url}">
+<meta property="og:image" content="${m.imatge}">
+<meta property="og:image:width" content="1200">
+<meta property="og:image:height" content="630">
+<meta property="og:image:alt" content="${esc(c.d.meta.titol)}">
+<meta name="twitter:card" content="summary_large_image">`;
 }
 
 function capcalera(c) {
@@ -148,7 +164,7 @@ ${enllacos(c.d.contacte.enllacos, c, "enllacos")}
 
 function portada(c) {
   const { d } = c;
-  return document(c, d.meta, `${capcalera(c)}
+  return document(c, `${capcalera(c)}
 <main>
 <section class="inici" id="inici">
 <h1>${d.inici.titol.map(esc).join("<br>")}</h1>
@@ -194,7 +210,7 @@ function projecte(c) {
   const { resultats: r, metode: m } = p;
   const grafic = p.clau === "email" ? graficClics(d.destacat.clics, "h2") : grafics[p.clau] ? `<div class="grafic">${grafics[p.clau](p.targeta)}</div>` : "";
   const veina = (clau, x) => `<li><a href="../${x.id}/"><span>${esc(t[clau])}</span> <strong>${esc(x.targeta.titol)}</strong></a></li>`;
-  return document(c, { titol: p.targeta.titol + ". " + d.nom, descripcio: p.targeta.text }, `${capcalera(c)}
+  return document(c, `${capcalera(c)}
 <main>
 <article class="destacat projecte">
 <h1>${esc(p.targeta.titol)}</h1>
@@ -223,4 +239,16 @@ ${veina("seguent", c.seguent)}
 ${peu(c)}`);
 }
 
-module.exports = { portada, projecte };
+// 404 en els tres idiomes alhora.
+function error(c) {
+  const { e, nom } = c;
+  return document({ ...c, idioma: e.idiomes[0].codi, meta: { titol: e.titol + ". " + nom } }, `<header class="capcalera"><a class="nom" href="${c.arrel}">${esc(nom)}</a></header>
+<main class="inici">
+<h1>${esc(e.titol)}</h1>
+<ul class="error">
+${llista(e.idiomes, (i) => `<li lang="${i.codi}"><p>${esc(i.text)}</p><a href="${c.arrel}${i.codi}/">${esc(i.enllac)}</a></li>`)}
+</ul>
+</main>`);
+}
+
+module.exports = { portada, projecte, error };
