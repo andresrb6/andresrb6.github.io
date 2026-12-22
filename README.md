@@ -9,7 +9,7 @@ HTML, CSS i JavaScript sense dependències ni procés de build. Està pensada pe
 .
 ├── index.html               # One-page: inici, sobre mi, experiència, projectes, competències, contacte
 ├── casos/                   # Una pàgina per cas d'estudi (mateix layout)
-│   └── seo-geo-ga4.html
+│   └── <id>.html
 ├── 404.html                 # Pàgina d'error
 ├── .nojekyll                # Serveix els fitxers tal qual (sense Jekyll)
 ├── assets/
@@ -28,11 +28,13 @@ HTML, CSS i JavaScript sense dependències ni procés de build. Està pensada pe
 
 Todo el contenido de los casos está en `data/casos.json`; para rellenar KPIs solo se edita texto.
 
-- `null` se muestra como **[PENDIENTE]** y `"measuring"` como **En medición** (en el idioma activo).
+- Un valor `null` o `"measuring"` no se muestra. Cada bloque del caso (`context`, `baseline`, `data`, `actions`, `decision`, `kpis`, `notWorking`, `learnings`) sale solo si tiene contenido.
+- `kpis[]`: `label`, `before`, `after`, `period`, `source`, `benchmark` o `target`, `state` y `nextReading`. `state`: `measured` (antes → después), `baseline` (solo el punto de partida) o `pending` (no se muestra). Sin `period` o sin `source`, el KPI no se publica.
+- `nextReading` (`"2027-01"`): sale como «Próxima lectura: enero de 2027».
 - `status`: `audit_done` (Auditoría completada), `in_progress` (En ejecución) o `measured` (Resultados medidos).
-- `published: false`: el caso no aparece en la web (ni tarjeta, ni enlace desde el CV). Si solo hay un caso publicado, su tarjeta ocupa todo el ancho.
+- `published: false`: el caso no aparece en la web (ni tarjeta, ni enlace desde el CV). Si el número de casos es impar, la última tarjeta ocupa todo el ancho.
 - `cv.bullet`: posición (empezando en 0) del logro de Tecnotrip en el CV que enlaza con el caso.
-- `card.kpis`: tres KPIs de la tarjeta. `kpis[].target`: objetivo opcional (columna «Objetivo»).
+- `card.kpis`: hasta tres KPIs de la tarjeta; `card.source`: su fuente y periodo.
 - Los textos van en `{ "es", "ca", "en" }`.
 
 **Publicar un caso nuevo:** copia `casos/seo-geo-ga4.html` como `casos/<id>.html`, cambia `data-case="<id>"` y los metadatos del `<head>` (title, description, canonical, og:*; en inglés), y pon `"published": true` en su entrada de `casos.json`, y adapta el bloque `application/ld+json` del `<head>` (url, name, description, keywords).

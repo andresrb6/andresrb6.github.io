@@ -20,8 +20,8 @@
     var current = PHASES.indexOf(c.status);
     return '<ol class="phases" aria-label="' + esc(t.phasesLabel) + '">' +
       t.phases.map(function (name, i) {
-        // Cada estado marca su fase como completada
-        var state = i <= current ? "done" : (i === current + 1 ? "next" : "todo");
+        // Una fase se marca como completada; "en ejecución" todavía no lo está
+        var state = i < current || (i === current && c.status !== "in_progress") ? "done" : (i <= current + 1 ? "next" : "todo");
         return '<li class="phase phase--' + state + '"' + (i === current ? ' aria-current="step"' : "") + ">" +
           '<span class="phase-dot" aria-hidden="true">' + (state === "done" ? "✓" : i + 1) + "</span>" +
           "<span>" + esc(name) + "</span></li>";
@@ -40,11 +40,11 @@
         "</ol></nav>" +
         '<div class="case-hero-top">' + D.status(c.status, t) + '<span class="case-kind">' + esc(t.caseStudy) + "</span></div>" +
         '<h1 class="case-title">' + esc(D.tr(c.title, lang)) + "</h1>" +
-        '<p class="case-subtitle">' + esc(D.tr(c.subtitle, lang)) + "</p>" +
+        (c.subtitle ? '<p class="case-subtitle">' + esc(D.tr(c.subtitle, lang)) + "</p>" : "") +
         phases(c, t) +
         '<dl class="case-meta">' +
           "<div><dt>" + esc(t.role) + "</dt><dd>" + esc(D.tr(c.role, lang)) + " · " + esc(c.company) + "</dd></div>" +
-          "<div><dt>" + esc(t.period) + "</dt><dd>" + D.value(c.period, lang, t) + "</dd></div>" +
+          (c.period ? "<div><dt>" + esc(t.period) + "</dt><dd>" + D.value(c.period, lang) + "</dd></div>" : "") +
           '<div class="case-meta-tools"><dt>' + esc(t.tools) + '</dt><dd><ul class="chips">' + tools + "</ul></dd></div>" +
         "</dl>" +
       "</div></header>";
@@ -57,50 +57,80 @@
       "</div></section>";
   }
 
-  function body(c, lang, t) {
-    var context = (D.tr(c.context, lang) || []).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("");
+  // Llista "etiqueta + text" (resum, troballes i dades)
+  function pairs(items) {
+    return '<ul class="findings">' + items.map(function (x) {
+      return "<li><strong>" + esc(x[0]) + "</strong><span>" + esc(x[1]) + "</span></li>";
+    }).join("") + "</ul>";
+  }
+  function areas(list, lang) {
+    return pairs(list.map(function (f) { return [D.tr(f.area, lang), D.tr(f.text, lang)]; }));
+  }
 
-    var baseline = (c.baseline || []).map(function (b) {
-      return '<li class="stat"><span class="stat-value">' + D.value(b.value, lang, t) + '</span><span class="stat-label">' + esc(D.tr(b.label, lang)) + "</span></li>";
+  // Taula de KPIs: abans → després si hi ha mesura; si no, només el punt de partida
+  function results(c, lang, t) {
+    var list = D.kpis(c);
+    if (!list.length) return "";
+    var measured = list.some(function (k) { return k.state === "measured"; });
+    var goal = list.some(function (k) { return k.benchmark || k.target; });
+    var sources = list.map(function (k) { return D.tr(k.source, lang); });
+    var oneSource = sources.every(function (x) { return x === sources[0]; });
+    var arrow = '<td class="kpi-arrow" aria-hidden="true">';
+    var col = function (x) { return '<th scope="col">' + esc(x) + "</th>"; };
+    var rows = list.map(function (k, i) {
+      return '<tr><th scope="row">' + esc(D.tr(k.label, lang)) + "</th><td>" + D.value(k.before, lang) + "</td>" +
+        (measured ? arrow + (D.has(k.after) ? "→" : "") + "</td><td>" + D.value(k.after, lang) + "</td>" : "") +
+        (goal ? "<td>" + (D.value(k.benchmark || k.target, lang) || "—") + "</td>" : "") +
+        (oneSource ? "" : "<td>" + esc(sources[i]) + ", " + D.value(k.period.before, lang) + "</td>") + "</tr>";
     }).join("");
-    var findings = (c.findings || []).map(function (f) {
-      return "<li><strong>" + esc(D.tr(f.area, lang)) + "</strong><span>" + D.value(f.text, lang, t) + "</span></li>";
-    }).join("");
-
-    var actions = (c.actions || []).map(function (a) {
-      var tag = a.done ? '<span class="action-state action-state--done">' + esc(t.done) + "</span>"
-                       : '<span class="action-state action-state--planned">' + esc(t.planned) + "</span>";
-      return '<li class="' + (a.done ? "is-done" : "is-planned") + '"><span>' + esc(D.tr(a.text, lang)) + "</span>" + tag + "</li>";
-    }).join("");
-
-    var hasTarget = (c.kpis || []).some(function (k) { return k.target; });
-    var rows = (c.kpis || []).map(function (k) {
-      return '<tr><th scope="row">' + esc(D.tr(k.label, lang)) + "</th><td>" + D.value(k.before, lang, t) +
-        '</td><td class="kpi-arrow" aria-hidden="true">→</td><td>' + D.value(k.after, lang, t) + "</td>" +
-        (hasTarget ? "<td>" + (k.target ? esc(k.target) : "—") + "</td>" : "") + "</tr>";
-    }).join("");
-    var table = '<div class="kpi-table-wrap" tabindex="0" role="region" aria-labelledby="kpi-caption"><table class="kpi-table">' +
-      '<caption id="kpi-caption">' + esc(t.tableCaption) + "</caption>" +
-      '<thead><tr><th scope="col">' + esc(t.kpi) + '</th><th scope="col">' + esc(t.before) +
-      '</th><td class="kpi-arrow" aria-hidden="true"></td><th scope="col">' + esc(t.after) + "</th>" +
-      (hasTarget ? '<th scope="col">' + esc(t.target || "") + "</th>" : "") + "</tr></thead>" +
+    return '<div class="kpi-table-wrap" tabindex="0" role="region" aria-labelledby="kpi-caption"><table class="kpi-table">' +
+      '<caption id="kpi-caption">' + esc(measured ? t.tableCaption : t.baselineCaption) + "</caption>" +
+      "<thead><tr>" + col(t.kpi) + (measured ? col(t.before) + arrow + "</td>" + col(t.after) : col(t.baseline)) +
+      (goal ? col(measured ? t.benchmark : t.target) : "") + (oneSource ? "" : col(t.source)) + "</tr></thead>" +
       "<tbody>" + rows + "</tbody></table></div>" +
-      '<p class="case-note">' + esc(t.dataNote) + "</p>";
+      (oneSource ? '<p class="case-note">' + esc(sources[0]) + "</p>" : "");
+  }
 
-    var learnings = D.tr(c.learnings, lang);
-    var learn = '<div class="learn-grid">' +
-      '<div class="learn-card"><h3>' + esc(t.learnings) + "</h3>" +
-        (learnings && learnings.length ? list(learnings, "check-list") : '<p class="val-measuring-block">' + esc(t.learningsPending) + "</p>") +
-      "</div>" +
-      '<div class="learn-card"><h3>' + esc(t.next) + "</h3>" + (list(D.tr(c.next, lang), "check-list") || D.value(null, lang, t)) + "</div>" +
-    "</div>";
+  // Cada bloc surt només si el cas en té contingut
+  function body(c, lang, t, tp) {
+    var out = "";
+    var card = c.card;
+    out += block("summary", t.summary, pairs([[tp.problem, D.tr(card.problem, lang)], [tp.execution, D.tr(card.execution, lang)], [tp.result, D.tr(card.result, lang)]]));
 
-    return block("context", t.context, '<div class="prose">' + context + "</div>") +
-      block("baseline", t.baseline, '<p class="case-lead">' + esc(t.baselineIntro) + '</p><ul class="stats">' + baseline + "</ul>" +
-        "<h3>" + esc(t.findings) + '</h3><ul class="findings">' + findings + "</ul>", true) +
-      block("actions", t.actions, '<ul class="actions">' + actions + "</ul>") +
-      block("results", t.results, table, true) +
-      block("learnings", t.learningsAndNext, learn);
+    if (c.context) out += block("context", t.context, '<div class="prose">' + D.tr(c.context, lang).map(function (p) { return "<p>" + esc(p) + "</p>"; }).join("") + "</div>");
+
+    if (c.baseline) {
+      out += block("baseline", t.baseline, '<ul class="stats">' + c.baseline.map(function (b) {
+        return '<li class="stat"><span class="stat-value">' + D.value(b.value, lang) + '</span><span class="stat-label">' + esc(D.tr(b.label, lang)) + "</span></li>";
+      }).join("") + "</ul>" + (c.findings ? "<h3>" + esc(t.findings) + "</h3>" + areas(c.findings, lang) : ""), true);
+    }
+
+    if (c.data) out += block("data", t.data, areas(c.data, lang), true);
+
+    if (c.actions) {
+      out += block("actions", t.actions, '<ul class="actions">' + c.actions.map(function (a) {
+        var tag = a.done ? '<span class="action-state action-state--done">' + esc(t.done) + "</span>"
+                         : '<span class="action-state action-state--planned">' + esc(t.planned) + "</span>";
+        return '<li class="' + (a.done ? "is-done" : "is-planned") + '"><span>' + esc(D.tr(a.text, lang)) + "</span>" + tag + "</li>";
+      }).join("") + "</ul>");
+    }
+
+    if (c.decision) out += block("decision", t.decision, '<div class="prose"><p>' + esc(D.tr(c.decision, lang)) + "</p></div>");
+
+    var table = results(c, lang, t);
+    if (table) out += block("results", D.kpis(c).some(function (k) { return k.state === "measured"; }) ? t.results : t.tracking, table, true);
+
+    if (c.notWorking) {
+      out += block("limits", t.notWorking, list(D.tr(c.notWorking, lang), "check-list") +
+        (c.nextReading ? '<p class="case-note">' + esc(t.nextReading) + ": " + esc(D.month(c.nextReading, lang)) + "</p>" : ""));
+    }
+
+    if (c.learnings) {
+      out += block("learnings", t.learningsAndNext, '<div class="learn-grid">' +
+        '<div class="learn-card"><h3>' + esc(t.learnings) + "</h3>" + list(D.tr(c.learnings, lang), "check-list") + "</div>" +
+        '<div class="learn-card"><h3>' + esc(t.next) + "</h3>" + list(D.tr(c.next, lang), "check-list") + "</div></div>");
+    }
+    return out;
   }
 
   function pager(c, lang, t) {
@@ -132,8 +162,8 @@
     }
     document.title = D.tr(c.title, lang) + " · " + t.caseStudy + " · Andrés Roldán Baldó";
     var desc = document.querySelector('meta[name="description"]');
-    if (desc && c.subtitle) desc.setAttribute("content", D.tr(c.subtitle, lang));
-    mount.innerHTML = hero(c, lang, t) + body(c, lang, t) + pager(c, lang, t);
+    if (desc) desc.setAttribute("content", D.tr(c.card.result, lang));
+    mount.innerHTML = hero(c, lang, t) + body(c, lang, t, dict.portfolio) + pager(c, lang, t);
     if (window.Site && window.Site.fit) window.Site.fit();
   }
 
