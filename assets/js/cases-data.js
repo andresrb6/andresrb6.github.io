@@ -43,11 +43,21 @@ window.CasesData = (function () {
     return field[lang] != null ? field[lang] : (field.es != null ? field.es : field.en);
   }
 
-  // Dato de KPI o cifra: null -> [PENDIENTE], "measuring" -> En medición
-  function value(v, lang, t) {
-    if (v == null) return '<span class="val-pending">' + esc(t.pending) + "</span>";
-    if (v === "measuring") return '<span class="val-measuring">' + esc(t.measuring) + "</span>";
-    return esc(tr(v, lang));
+  // Un dato sin valor (null o "measuring") no se muestra nunca
+  function has(v) { return v != null && v !== "measuring"; }
+  function value(v, lang) { return has(v) ? esc(tr(v, lang)) : ""; }
+
+  // Un KPI solo se publica con periodo y fuente, y si está medido o es punto de partida
+  function kpis(c) {
+    return (c.kpis || []).filter(function (k) {
+      return (k.state === "measured" || k.state === "baseline") && k.period && k.source;
+    });
+  }
+
+  // "2027-01" -> "gener de 2027"
+  function month(ym, lang) {
+    var p = ym.split("-");
+    return new Intl.DateTimeFormat(lang, { month: "long", year: "numeric" }).format(new Date(+p[0], +p[1] - 1, 1));
   }
 
   function status(key, t) {
@@ -63,7 +73,10 @@ window.CasesData = (function () {
     url: url,
     esc: esc,
     tr: tr,
+    has: has,
     value: value,
+    kpis: kpis,
+    month: month,
     status: status
   };
 })();
