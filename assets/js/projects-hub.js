@@ -1,4 +1,4 @@
-/* Hub de proyectos de la one-page: una tarjeta por caso de data/casos.json */
+/* Hub de proyectos de la one-page: una tarjeta por caso publicado de data/casos.json */
 (function () {
   "use strict";
 
@@ -15,10 +15,8 @@
   }
 
   function card(c, lang, t, tp) {
-    var link = c.published
-      ? '<a class="project-link" href="' + esc(D.url(c)) + '">' + esc(tp.viewCase) + '<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>'
-      : '<span class="case-soon">' + esc(tp.soon) + "</span>";
-    return '<article class="project-card case-card' + (c.published ? "" : " is-soon") + '">' +
+    var link = '<a class="project-link" href="' + esc(D.url(c)) + '">' + esc(tp.viewCase) + '<svg aria-hidden="true"><use href="#i-arrow"/></svg></a>';
+    return '<article class="project-card case-card">' +
       '<div class="case-card-top">' +
         '<span class="case-card-icon" aria-hidden="true"><svg><use href="#i-' + esc(c.icon || "chart") + '"/></svg></span>' +
         D.status(c.status, t) +
@@ -40,7 +38,7 @@
     var lang = window.Site.lang();
     var dict = window.Site.dict();
     D.load().then(function () {
-      grid.innerHTML = D.cases().map(function (c) { return card(c, lang, dict.cases, dict.portfolio); }).join("");
+      grid.innerHTML = D.published().map(function (c) { return card(c, lang, dict.cases, dict.portfolio); }).join("");
     }).catch(function () {
       grid.innerHTML = '<p class="projects-empty" role="alert">' + esc(dict.cases.loadError) + "</p>";
     });

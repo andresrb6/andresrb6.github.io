@@ -220,7 +220,6 @@ a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--sec, var(
   display: flex; align-items: flex-end; padding: 0 0 22% 0; justify-content: center; object-fit: cover;
 }
 .photo-placeholder svg { display: none; }
-.photo-placeholder .photo-caption { font-family: var(--f-mono); font-size: var(--t-sm); letter-spacing: -0.04em; }
 .hero-pills { display: flex; flex-wrap: wrap; gap: 8px; }
 .hero-pills .pill { background: var(--ink); color: var(--cream); }
 .hero-pills svg { display: none; }
@@ -297,6 +296,7 @@ a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--sec, var(
 /* 03 · Projectes: opció A (família violeta) */
 .projects { display: grid; gap: 16px; }
 @media (min-width: 760px) { .projects { grid-template-columns: 1fr 1fr; } }
+.projects > :only-child { grid-column: 1 / -1; }
 .project-card { display: flex; flex-direction: column; gap: 20px; padding: clamp(20px, 3vw, 32px); border-radius: var(--r); background: var(--paper); color: var(--ink); }
 .project-card:nth-child(4n+1) { background: var(--cobalt); color: var(--cream); }
 .project-card:nth-child(4n+2) { background: var(--ink); color: var(--cream); }
@@ -317,7 +317,6 @@ a:hover { text-decoration-thickness: 2px; text-decoration-color: var(--sec, var(
 .card-kpi-value { display: block; font-family: var(--f-display); font-weight: 600; font-size: clamp(30px, 3.2vw, 52px); line-height: 1; letter-spacing: -0.03em; white-space: nowrap; }
 .card-kpi-value .val-pending, .card-kpi-value .val-measuring { font-family: var(--f-mono); font-size: var(--t-sm); font-weight: 400; letter-spacing: -0.04em; }
 .card-kpi-label { display: block; margin-top: 6px; font-family: var(--f-mono); font-size: var(--t-caption); letter-spacing: -0.03em; text-transform: uppercase; }
-.case-soon { margin-top: auto; font-family: var(--f-mono); font-size: var(--t-sm); letter-spacing: -0.04em; }
 .projects-empty { padding: 24px; border-radius: var(--r); background: var(--paper); }
 
 /* 04 · Competències */

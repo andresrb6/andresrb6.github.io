@@ -1,6 +1,6 @@
 {
   "_confidencialidad": "CONFIDENCIAL: las capturas y cifras absolutas de GA4, Search Console y Brevo deben anonimizarse o mostrarse como variaciones porcentuales antes de publicar. Pedir el visto bueno a la dirección de Tecnotrip antes de publicar cualquier dato.",
-  "_ayuda": "Valores: null = se muestra [PENDIENTE]; \"measuring\" = se muestra 'En medición'; cualquier otro texto se muestra tal cual. Estados: audit_done | in_progress | measured. Textos en {\"es\", \"ca\", \"en\"}. Un caso con \"published\": false sale en el hub como 'Caso en preparación' y sin enlace. card.kpis: 3 KPIs de la tarjeta. kpis[].target: objetivo opcional (columna 'Objetivo').",
+  "_ayuda": "Valores: null = se muestra [PENDIENTE]; \"measuring\" = se muestra 'En medición'; cualquier otro texto se muestra tal cual. Estados: audit_done | in_progress | measured. Textos en {\"es\", \"ca\", \"en\"}. Un caso con \"published\": false no aparece en la web. card.kpis: 3 KPIs de la tarjeta. kpis[].target: objetivo opcional (columna 'Objetivo').",
   "cases": [
     {
       "id": "seo-geo-ga4",
@@ -28,9 +28,9 @@
       },
       "card": {
         "problem": {
-          "ca": "La web vivia de la marca: el 96% dels clics orgànics eren cerques de “Tecnotrip” i ningú mesurava la visibilitat a l'IA.",
-          "es": "La web vivía de la marca: el 96% de los clics orgánicos eran búsquedas de “Tecnotrip” y nadie medía la visibilidad en la IA.",
-          "en": "The website lived off the brand: 96% of organic clicks were “Tecnotrip” searches, and nobody tracked AI visibility."
+          "ca": "La web vivia de la marca: dels clics amb cerca visible a Google, el 96 % eren de «Tecnotrip», i ningú mesurava la visibilitat a la IA.",
+          "es": "La web vivía de la marca: de los clics con búsqueda visible en Google, el 96 % eran de «Tecnotrip», y nadie medía la visibilidad en la IA.",
+          "en": "The website lived off the brand: of the clicks with a query visible in Google, 96% were “Tecnotrip” searches, and nobody tracked AI visibility."
         },
         "execution": {
           "ca": "3 auditories (tècnica, Search Console i GEO) amb 30 prompts × 4 assistents d'IA i un pla d'acció prioritzat.",
@@ -41,9 +41,9 @@
         "kpis": [
           {
             "label": {
-              "ca": "Clics de marca",
-              "es": "Clics de marca",
-              "en": "Branded clicks"
+              "ca": "Clics de marca (consultes visibles)",
+              "es": "Clics de marca (consultas visibles)",
+              "en": "Branded clicks (visible queries)"
             },
             "value": "96%"
           },
@@ -157,14 +157,6 @@
             "en": "AI assistants citing the company website"
           },
           "value": "1/4"
-        },
-        {
-          "label": {
-            "ca": "Taxa de conversió web (GA4)",
-            "es": "Tasa de conversión web (GA4)",
-            "en": "Website conversion rate (GA4)"
-          },
-          "value": null
         }
       ],
       "findings": [
@@ -239,14 +231,6 @@
             "es": "La web no es fácil de citar para una IA: especificaciones sin tablas, fichas marcadas como artículo y entidad de marca incompleta.",
             "en": "The site is hard for AI to cite: specs without tables, product pages marked up as articles and an incomplete brand entity."
           }
-        },
-        {
-          "area": {
-            "ca": "Mesura i conversió (GA4)",
-            "es": "Medición y conversión (GA4)",
-            "en": "Measurement and conversion (GA4)"
-          },
-          "text": null
         }
       ],
       "actions": [
@@ -326,9 +310,9 @@
       "kpis": [
         {
           "label": {
-            "ca": "Clics orgànics de marca",
-            "es": "Clics orgánicos de marca",
-            "en": "Branded organic clicks"
+            "ca": "Clics orgànics de marca (consultes visibles)",
+            "es": "Clics orgánicos de marca (consultas visibles)",
+            "en": "Branded organic clicks (visible queries)"
           },
           "before": "96%",
           "after": "measuring",
@@ -391,16 +375,6 @@
             "en": "Active rich results"
           },
           "before": "0",
-          "after": "measuring",
-          "target": null
-        },
-        {
-          "label": {
-            "ca": "Taxa de conversió web (GA4)",
-            "es": "Tasa de conversión web (GA4)",
-            "en": "Website conversion rate (GA4)"
-          },
-          "before": null,
           "after": "measuring",
           "target": null
         }
