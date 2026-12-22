@@ -49,7 +49,7 @@
     "text": {
       "ca": "Analítica, email marketing, CRM, SEO i automatització amb IA per a una empresa industrial B2B. Doble grau en ADE i Màrqueting i Comunicació Digital.",
       "es": "Analítica, email marketing, CRM, SEO y automatización con IA para una empresa industrial B2B. Doble grado en ADE y Marketing y Comunicación Digital.",
-      "en": "Analytics, email marketing, CRM, SEO and AI automation for a B2B industrial company. Double degree in Business Administration and Digital Marketing and Communication."
+      "en": "Analytics, email marketing, CRM, SEO and AI automation for a B2B industrial company. Double degree in Business Administration and Marketing & Digital Communication."
     },
     "enllacos": [
       {
@@ -220,7 +220,7 @@
       },
       "text": {
         "ca": "Mesura de leads a GA4 i implantació de Zoho CRM. Cada consulta del formulari web hi entra amb el seu origen.",
-        "es": "Medición de leads en GA4 e implantación de Zoho CRM. Cada consulta del formulario web entra en él con su origen.",
+        "es": "Medición de leads en GA4 e implantación de Zoho CRM. Cada consulta del formulario web llega al CRM con su origen.",
         "en": "Lead measurement in GA4 and Zoho CRM rollout. Every enquiry from the website form reaches the CRM with its source."
       },
       "diagrama": {
@@ -425,9 +425,9 @@
           "en": "4,412 recorded clicks"
         },
         "text": {
-          "ca": "Clics a les newsletters de 2026, un per quadrat. En rosa, els que van fer persones.",
-          "es": "Clics en las newsletters de 2026, uno por cuadrado. En rosa, los que hicieron personas.",
-          "en": "Clicks in the 2026 newsletters, one per square. In pink, those made by people."
+          "ca": "Cada quadrat és un clic a les newsletters de 2026. En rosa, els de persones.",
+          "es": "Cada cuadrado es un clic en las newsletters de 2026. En rosa, los de personas.",
+          "en": "Each square is a click in the 2026 newsletters. In pink, clicks from people."
         },
         "boto": {
           "ca": "Mostra només els reals",
@@ -530,7 +530,7 @@
         "titol": {
           "ca": "Doble grau en ADE i Màrqueting i Comunicació Digital",
           "es": "Doble grado en ADE y Marketing y Comunicación Digital",
-          "en": "Double degree in Business Administration and Digital Marketing and Communication"
+          "en": "Double degree in Business Administration and Marketing & Digital Communication"
         },
         "lloc": "Euncet Business School, UPC",
         "dates": [
