@@ -120,7 +120,10 @@
         return '<article class="skill-card reveal is-visible">' +
           '<span class="skill-icon" aria-hidden="true"><svg><use href="#i-' + esc(g.icon) + '"/></svg></span>' +
           "<h3>" + esc(g.title) + '</h3><ul class="chips">' +
-          g.items.map(function (s) { return '<li class="chip">' + esc(s) + "</li>"; }).join("") +
+          g.items.map(function (s) {
+            var to = window.TOOL_LINKS[s];
+            return '<li class="chip">' + (to ? '<a href="#' + esc(to) + '">' + esc(s) + "</a>" : esc(s)) + "</li>";
+          }).join("") +
           "</ul></article>";
       }).join("");
     }
