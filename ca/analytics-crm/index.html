@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="ca">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analítica i CRM. Andrés Roldán</title>
+<meta name="description" content="Mesura de leads a GA4 i implantació de Zoho CRM. Cada consulta del formulari web hi entra amb el seu origen.">
+<meta name="theme-color" content="#A8C8E6">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../temes/1/lletra/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../temes/1/estils.css">
+<script src="../../temes/1/clics.js" defer></script>
+</head>
+<body>
+<header class="capcalera">
+<a class="nom" href="../#inici">Andrés Roldán</a>
+<nav aria-label="Principal">
+<ul class="menu">
+<li><a href="../#projectes">Projectes</a></li>
+<li><a href="../#experiencia">Experiència</a></li>
+<li><a href="../#eines">Eines</a></li>
+<li><a href="../#contacte">Contacte</a></li>
+</ul>
+<ul class="idiomes" aria-label="Idioma">
+<li><a href="../../ca/analytics-crm/" lang="ca" hreflang="ca" aria-current="true"><abbr title="Català">CA</abbr></a></li>
+<li><a href="../../es/analytics-crm/" lang="es" hreflang="es"><abbr title="Español">ES</abbr></a></li>
+<li><a href="../../en/analytics-crm/" lang="en" hreflang="en"><abbr title="English">EN</abbr></a></li>
+</ul>
+</nav>
+</header>
+<main>
+<article class="destacat projecte">
+<h1>Analítica i CRM</h1>
+<div class="cos">
+<section><h2>Situació inicial</h2><p>GA4 no havia registrat cap lead en 12 mesos i les ofertes es controlaven en fulls d’Excel.</p></section>
+<section><h2>Què vaig fer</h2><ol><li>Auditoria de GA4.</li><li>Formulari de contacte únic en tres idiomes, amb cinc tipus de consulta i nou camps ocults d’origen.</li><li>Esdeveniment <code>generate_lead</code> i clics de telèfon, correu i WhatsApp, amb Tag Manager.</li><li>Enviament automàtic de cada consulta a Zoho CRM amb Make, amb avís si el contacte ja existeix.</li><li>Implantació de Zoho CRM: selecció, pilot, configuració, càrrega de dades i formació.</li><li>Consent Mode v2 i quadre de comandament a Looker Studio.</li></ol></section>
+<section class="dades"><h2>Resultats</h2>
+<div class="taula"><table>
+<thead><tr><td></td><th scope="col">Abans</th><th scope="col">Desembre de 2026</th></tr></thead>
+<tbody>
+<tr class="principal"><th scope="row">Consultes del formulari web amb origen registrat</th><td>Cap</td><td class="resultat-clau">Totes</td></tr>
+<tr><th scope="row">Empreses al CRM</th><td>Fulls d’Excel</td><td class="resultat-clau">Més de 6.500</td></tr>
+<tr><th scope="row">Oportunitats al CRM</th><td>Fulls d’Excel</td><td class="resultat-clau">Més de 400</td></tr>
+</tbody>
+</table></div></section>
+<section><h2>Punt de millora</h2><p>La majoria de consultes encara entren per correu i no porten origen automàtic.</p></section>
+<section><h2>Eines i període</h2><p>GA4, Tag Manager, Make, Zoho CRM, Looker Studio i WordPress. Octubre – desembre de 2026.</p></section>
+</div>
+<div class="grafic"><figure class="flux" aria-label="Formulari web → Tag Manager → GA4, i Formulari web → Make → Zoho CRM">
+<div class="node origen"><strong>Formulari web</strong><span>9 camps ocults: UTM, referrer, ga_client_id</span></div>
+<span class="fil" aria-hidden="true"></span><div class="node"><strong>Tag Manager</strong><span>dataLayer</span></div><span class="fil" aria-hidden="true"></span><div class="node final"><strong>GA4</strong><span>generate_lead</span></div>
+<span class="fil" aria-hidden="true"></span><div class="node"><strong>Make</strong><span>webhook i avís de duplicats</span></div><span class="fil" aria-hidden="true"></span><div class="node final"><strong>Zoho CRM</strong><span>lead amb origen</span></div>
+</figure></div>
+</article>
+<nav aria-label="Projectes">
+<ul class="veins">
+<li><a href="../ai-automation/"><span>Projecte anterior</span> <strong>Automatització amb IA</strong></a></li>
+<li><a href="../market-research/"><span>Projecte següent</span> <strong>Prospecció de mercats</strong></a></li>
+</ul>
+</nav>
+</main>
+
+<footer id="contacte">
+<h2>Contacte</h2>
+<ul class="enllacos"><li><a href="mailto:andresroldan.rb6@gmail.com">Escriu-me</a></li><li><a href="https://www.linkedin.com/in/andres-roldan-baldo-marketing-empresa">LinkedIn</a></li><li><a href="../../assets/docs/CV_Andres_Roldan_ES_2026.pdf">Baixa el CV</a></li></ul>
+</footer>
+</body>
+</html>

@@ -1,6 +1,6 @@
 /*
  * Genera l'HTML de la web: node scripts/genera.js
- * Textos i dades: data/portada.json. Disseny: temes/<tema de config.json>/.
+ * Textos i dades: data/portada.json i data/projectes.json. Disseny: temes/<tema de config.json>/.
  * L'HTML generat es puja al repositori perquè GitHub Pages el serveixi tal qual.
  */
 "use strict";
@@ -38,42 +38,73 @@ function tradueix(v, idioma) {
 const nomTema = String(llegeix("config.json").tema);
 const tema = require(path.join(ARREL, "temes", nomTema));
 const portada = llegeix("data/portada.json");
+const { etiquetes, projectes } = llegeix("data/projectes.json");
 
 for (const { codi } of IDIOMES) {
+  const d = tradueix(portada, codi);
+  const comu = { d, t: tradueix(etiquetes, codi), idioma: codi, idiomes: IDIOMES };
+  const ps = tradueix(projectes, codi).map((p) => ({ ...p, targeta: d.projectes[p.clau] }));
+
+  // Portada: "enllacos" porta de cada targeta a la seva pàgina.
   escriu(codi + "/index.html", tema.portada({
-    d: tradueix(portada, codi),
-    idioma: codi,
-    idiomes: IDIOMES,
-    arrel: "../",
-    recursos: "../temes/" + nomTema + "/"
+    ...comu, arrel: "../", recursos: "../temes/" + nomTema + "/", inici: "", ruta: "",
+    enllacos: Object.fromEntries(ps.map((p) => [p.clau, p.id + "/"]))
   }));
+
+  ps.forEach((p, i) => escriu(codi + "/" + p.id + "/index.html", tema.projecte({
+    ...comu, arrel: "../../", recursos: "../../temes/" + nomTema + "/", inici: "../", ruta: p.id + "/",
+    p, anterior: ps[(i + ps.length - 1) % ps.length], seguent: ps[(i + 1) % ps.length]
+  })));
 }
 
-// Arrel: idioma del navegador; si no és cap dels tres, anglès. ?lang= i les àncores antigues continuen funcionant.
-escriu("index.html", `<!doctype html>
+// Codi que tria l'idioma: ?lang=, el del navegador o, si no és cap dels tres, anglès.
+const TRIA = `var idiomes = ${JSON.stringify(IDIOMES.map((i) => i.codi))};
+  var demanats = [new URLSearchParams(location.search).get("lang")].concat(navigator.languages || [navigator.language]);
+  var tria = demanats.map(function (l) { return String(l).slice(0, 2).toLowerCase(); })
+    .filter(function (l) { return idiomes.indexOf(l) !== -1; })[0] || "en";`;
+
+function redireccio(f, { titol, cap, codi, desti }) {
+  escriu(f, `<!doctype html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>${tradueix(portada.meta.titol, "en")}</title>
-<meta name="description" content="${tradueix(portada.meta.descripcio, "en")}">
-<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">
+<title>${titol}</title>
+${cap}
 <script>
 (function () {
-  var idiomes = ${JSON.stringify(IDIOMES.map((i) => i.codi))};
-  var demanats = [new URLSearchParams(location.search).get("lang")].concat(navigator.languages || [navigator.language]);
-  var tria = demanats.map(function (l) { return String(l).slice(0, 2).toLowerCase(); })
-    .filter(function (l) { return idiomes.indexOf(l) !== -1; })[0] || "en";
-  var ancores = { "#portfolio": "#projectes", "#experience": "#experiencia", "#skills": "#eines", "#contact": "#contacte" };
-  location.replace(tria + "/" + (location.hash.indexOf("#exp-") === 0 ? "#experiencia" : ancores[location.hash] || ""));
+  ${TRIA}
+  ${codi}
 })();
 </script>
 </head>
 <body>
-<h1>${portada.nom}</h1>
+<h1>${titol}</h1>
 <ul>
-${IDIOMES.map((i) => `<li><a href="${i.codi}/" lang="${i.codi}">${i.nom}</a></li>`).join("\n")}
+${IDIOMES.map((i) => `<li><a href="${desti(i.codi)}" lang="${i.codi}">${i.nom}</a></li>`).join("\n")}
 </ul>
 </body>
 </html>
 `);
+}
+
+// Arrel. Les àncores antigues continuen funcionant.
+redireccio("index.html", {
+  titol: tradueix(portada.meta.titol, "en"),
+  cap: `<meta name="description" content="${tradueix(portada.meta.descripcio, "en")}">
+<link rel="icon" href="assets/img/favicon.svg" type="image/svg+xml">`,
+  codi: `var ancores = { "#portfolio": "#projectes", "#experience": "#experiencia", "#skills": "#eines", "#contact": "#contacte" };
+  location.replace(tria + "/" + (location.hash.indexOf("#exp-") === 0 ? "#experiencia" : ancores[location.hash] || ""));`,
+  desti: (codi) => codi + "/"
+});
+
+// Adreces antigues dels projectes.
+for (const p of projectes) {
+  redireccio("casos/" + p.antic + ".html", {
+    titol: tradueix(portada.projectes[p.clau].titol, "en"),
+    cap: `<link rel="canonical" href="https://andresrb6.github.io/en/${p.id}/">
+<noscript><meta http-equiv="refresh" content="0; url=../en/${p.id}/"></noscript>`,
+    codi: `location.replace("../" + tria + "/${p.id}/");`,
+    desti: (codi) => "../" + codi + "/" + p.id + "/"
+  });
+}

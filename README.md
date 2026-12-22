@@ -9,18 +9,19 @@ HTML estàtic en català, castellà i anglès, generat amb Node sense dependènc
 .
 ├── config.json              # Tema actiu
 ├── data/portada.json        # Textos i dades de la portada en CA / ES / EN
+├── data/projectes.json      # Textos i dades de les cinc pàgines de projecte
 ├── temes/1/                 # Disseny: plantilles, estils, gràfics i lletra (sense cap text ni xifra)
 ├── scripts/genera.js        # Genera l'HTML a partir de data/ i del tema
 ├── index.html               # Generat: porta a l'idioma del navegador
-├── ca/ es/ en/              # Generat: la portada en cada idioma
-├── casos/                   # Pàgines de cas (data/casos.json + assets/)
+├── ca/ es/ en/              # Generat: portada i pàgines de projecte en cada idioma
+├── casos/                   # Generat: redireccions de les adreces antigues
 ├── 404.html
-└── assets/                  # CV en PDF, favicon i codi de les pàgines de cas
+└── assets/                  # CV en PDF i favicon
 ```
 
-## Editar la portada
+## Editar els textos
 
-1. Canvia el text a `data/portada.json`, en els tres idiomes.
+1. Canvia el text a `data/portada.json` o `data/projectes.json`, en els tres idiomes.
 2. Genera l'HTML i puja'l amb la resta de canvis. No editis a mà els fitxers generats.
 
 ```bash
@@ -29,24 +30,7 @@ node scripts/genera.js
 
 La lletra és Familjen Grotesk, amb llicència OFL (`temes/1/lletra/LICENSE`).
 
-## Casos de estudio (`data/casos.json`)
-
-Todo el contenido de los casos está en `data/casos.json`; para rellenar KPIs solo se edita texto.
-
-- Un valor `null` o `"measuring"` no se muestra. Cada bloque del caso (`context`, `baseline`, `data`, `actions`, `decision`, `kpis`, `notWorking`, `learnings`) sale solo si tiene contenido.
-- `kpis[]`: `label`, `before`, `after`, `period`, `source`, `benchmark` o `target`, `state` y `nextReading`. `state`: `measured` (antes → después), `baseline` (solo el punto de partida) o `pending` (no se muestra). Sin `period` o sin `source`, el KPI no se publica.
-- `nextReading` (`"2027-01"`): sale como «Próxima lectura: enero de 2027».
-- `status`: `audit_done` (Auditoría completada), `in_progress` (En ejecución) o `measured` (Resultados medidos).
-- `published: false`: el caso no aparece en la web (ni tarjeta, ni enlace desde el CV). Si el número de casos es impar, la última tarjeta ocupa todo el ancho.
-- `cv.bullet`: posición (empezando en 0) del logro de Tecnotrip en el CV que enlaza con el caso.
-- `card.kpis`: hasta tres KPIs de la tarjeta; `card.source`: su fuente y periodo.
-- Los textos van en `{ "es", "ca", "en" }`.
-
-**Publicar un caso nuevo:** copia `casos/seo-geo-ga4.html` como `casos/<id>.html`, cambia `data-case="<id>"` y los metadatos del `<head>` (title, description, canonical, og:*; en inglés), y pon `"published": true` en su entrada de `casos.json`, y adapta el bloque `application/ld+json` del `<head>` (url, name, description, keywords).
-
 > ℹ️ El CV en PDF (`assets/docs/`) no se actualiza solo: puede quedar desactualizado respecto a la web.
-
-> `casos.json` se carga con `fetch()`: funciona en GitHub Pages y con un servidor local (ver abajo), no abriendo `index.html` con doble clic.
 
 ## Provar en local
 
