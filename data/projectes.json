@@ -1,0 +1,564 @@
+{
+  "etiquetes": {
+    "situacio": {
+      "ca": "Situació inicial",
+      "es": "Situación inicial",
+      "en": "Starting point"
+    },
+    "accions": {
+      "ca": "Què vaig fer",
+      "es": "Qué hice",
+      "en": "What I did"
+    },
+    "resultats": {
+      "ca": "Resultats",
+      "es": "Resultados",
+      "en": "Results"
+    },
+    "millora": {
+      "ca": "Punt de millora",
+      "es": "Punto de mejora",
+      "en": "Still to improve"
+    },
+    "eines": {
+      "ca": "Eines i període",
+      "es": "Herramientas y periodo",
+      "en": "Tools and period"
+    },
+    "veure": {
+      "ca": "Veure el projecte",
+      "es": "Ver el proyecto",
+      "en": "View project"
+    },
+    "anterior": {
+      "ca": "Projecte anterior",
+      "es": "Proyecto anterior",
+      "en": "Previous project"
+    },
+    "seguent": {
+      "ca": "Projecte següent",
+      "es": "Proyecto siguiente",
+      "en": "Next project"
+    }
+  },
+  "projectes": [
+    {
+      "id": "email-marketing",
+      "clau": "email",
+      "antic": "email-marketing-crm",
+      "situacio": {
+        "ca": "El 18,8 % dels correus no arribava i hi havia contactes duplicats en dos idiomes.",
+        "es": "El 18,8 % de los correos no llegaba y había contactos duplicados en dos idiomas.",
+        "en": "18.8% of emails were not delivered, and there were duplicate contacts in two languages."
+      },
+      "accions": [
+        {
+          "ca": "Auditoria de les 18 campanyes de juliol a setembre.",
+          "es": "Auditoría de las 18 campañas de julio a septiembre.",
+          "en": "Audit of the 18 campaigns sent from July to September."
+        },
+        {
+          "ca": "Validació de tota la base amb ZeroBounce.",
+          "es": "Validación de toda la base con ZeroBounce.",
+          "en": "Validation of the whole database with ZeroBounce."
+        },
+        {
+          "ca": "Arxiu de més de 10.000 contactes antics i càrrega de 3.500, amb idioma, tipus de client i base legal.",
+          "es": "Archivo de más de 10.000 contactos antiguos y carga de 3.500, con idioma, tipo de cliente y base legal.",
+          "en": "More than 10,000 old contacts archived and 3,500 loaded, with language, customer type and legal basis."
+        },
+        {
+          "ca": "Llista de supressió permanent amb baixes i rebots.",
+          "es": "Lista de supresión permanente con bajas y rebotes.",
+          "en": "Permanent suppression list with unsubscribes and bounces."
+        },
+        {
+          "ca": "Segona auditoria, separant els clics automàtics dels de persones.",
+          "es": "Segunda auditoría, separando los clics automáticos de los de personas.",
+          "en": "Second audit, separating automatic clicks from human ones."
+        }
+      ],
+      "resultats": {
+        "font": {
+          "ca": "Mailchimp, 18 campanyes de jul–set contra 6 d’oct–nov de 2026",
+          "es": "Mailchimp, 18 campañas de jul–sep frente a 6 de oct–nov de 2026",
+          "en": "Mailchimp, 18 campaigns in Jul–Sep against 6 in Oct–Nov 2026"
+        },
+        "taula": {
+          "cap": [
+            {
+              "ca": "Jul–set",
+              "es": "Jul–sep",
+              "en": "Jul–Sep"
+            },
+            {
+              "ca": "Oct–nov",
+              "es": "Oct–nov",
+              "en": "Oct–Nov"
+            },
+            {
+              "ca": "Referència",
+              "es": "Referencia",
+              "en": "Benchmark"
+            }
+          ],
+          "columna": 1,
+          "files": [
+            {
+              "nom": {
+                "ca": "Taxa de rebot",
+                "es": "Tasa de rebote",
+                "en": "Bounce rate"
+              },
+              "principal": true,
+              "valors": [
+                {
+                  "ca": "18,8 %",
+                  "es": "18,8 %",
+                  "en": "18.8%"
+                },
+                {
+                  "ca": "0,9 %",
+                  "es": "0,9 %",
+                  "en": "0.9%"
+                },
+                {
+                  "ca": "menys del 2 %",
+                  "es": "menos del 2 %",
+                  "en": "under 2%"
+                }
+              ]
+            },
+            {
+              "nom": {
+                "ca": "Rebot dur",
+                "es": "Rebote duro",
+                "en": "Hard bounces"
+              },
+              "valors": [
+                {
+                  "ca": "4,13 %",
+                  "es": "4,13 %",
+                  "en": "4.13%"
+                },
+                {
+                  "ca": "0,38 %",
+                  "es": "0,38 %",
+                  "en": "0.38%"
+                },
+                {
+                  "ca": "menys del 0,5 %",
+                  "es": "menos del 0,5 %",
+                  "en": "under 0.5%"
+                }
+              ]
+            },
+            {
+              "nom": {
+                "ca": "Baixes i rebot dur",
+                "es": "Bajas y rebote duro",
+                "en": "Unsubscribes and hard bounces"
+              },
+              "valors": [
+                {
+                  "ca": "4,58 %",
+                  "es": "4,58 %",
+                  "en": "4.58%"
+                },
+                {
+                  "ca": "0,76 %",
+                  "es": "0,76 %",
+                  "en": "0.76%"
+                },
+                {
+                  "ca": "menys de l’1,2 %",
+                  "es": "menos del 1,2 %",
+                  "en": "under 1.2%"
+                }
+              ]
+            },
+            {
+              "nom": {
+                "ca": "Taxa de clics reals",
+                "es": "Tasa de clics reales",
+                "en": "Human click rate"
+              },
+              "valors": [
+                {
+                  "ca": "0,45 %",
+                  "es": "0,45 %",
+                  "en": "0.45%"
+                },
+                {
+                  "ca": "0,98 %",
+                  "es": "0,98 %",
+                  "en": "0.98%"
+                },
+                {
+                  "ca": "2–3 %",
+                  "es": "2–3 %",
+                  "en": "2–3%"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "millora": {
+        "ca": "La taxa de clics s’ha doblat, però encara és per sota del 2–3 % de referència. La meitat de la llista porta quatre campanyes o més sense obrir ni clicar.",
+        "es": "La tasa de clics se ha duplicado, pero todavía está por debajo del 2–3 % de referencia. La mitad de la lista lleva cuatro campañas o más sin abrir ni hacer clic.",
+        "en": "The click rate has doubled, but it is still below the 2–3% benchmark. Half of the list has gone four or more campaigns without opening or clicking."
+      },
+      "eines": {
+        "ca": "Mailchimp i ZeroBounce. Setembre – desembre de 2026.",
+        "es": "Mailchimp y ZeroBounce. Septiembre – diciembre de 2026.",
+        "en": "Mailchimp and ZeroBounce. September – December 2026."
+      }
+    },
+    {
+      "id": "ai-visibility",
+      "clau": "geo",
+      "antic": "seo-geo-ga4",
+      "situacio": {
+        "ca": "No hi havia cap dada sobre si els assistents d’IA recomanaven l’empresa. A Google, el 96 % dels clics amb consulta visible eren de cerques de la marca.",
+        "es": "No había ningún dato sobre si los asistentes de IA recomendaban la empresa. En Google, el 96 % de los clics con consulta visible eran de búsquedas de la marca.",
+        "en": "There was no data on whether AI assistants recommended the company. On Google, 96% of clicks with a visible query came from brand searches."
+      },
+      "accions": [
+        {
+          "ca": "27 preguntes de comprador sense la marca, en castellà, anglès i francès, a ChatGPT, Gemini, Perplexity i la cerca de Claude.",
+          "es": "27 preguntas de comprador sin la marca, en castellano, inglés y francés, a ChatGPT, Gemini, Perplexity y la búsqueda de Claude.",
+          "en": "27 buyer questions without the brand name, in Spanish, English and French, put to ChatGPT, Gemini, Perplexity and Claude’s web search."
+        },
+        {
+          "ca": "Registre de la presència, la posició i les fonts citades a les 108 respostes.",
+          "es": "Registro de la presencia, la posición y las fuentes citadas en las 108 respuestas.",
+          "en": "Record of presence, position and cited sources in the 108 answers."
+        },
+        {
+          "ca": "Auditoria SEO tècnica i de Search Console.",
+          "es": "Auditoría SEO técnica y de Search Console.",
+          "en": "Technical SEO and Search Console audit."
+        },
+        {
+          "ca": "Pàgina d’inici nova i pàgina «Empresa» en tres idiomes.",
+          "es": "Página de inicio nueva y página «Empresa» en tres idiomas.",
+          "en": "New home page and “Company” page in three languages."
+        }
+      ],
+      "resultats": {
+        "font": {
+          "ca": "19 i 20 d’octubre de 2026",
+          "es": "19 y 20 de octubre de 2026",
+          "en": "19 and 20 October 2026"
+        },
+        "llista": [
+          {
+            "ca": "Tecnotrip surt en 38 de 108 respostes, el **35 %**. La marca següent, en el 30 %.",
+            "es": "Tecnotrip aparece en 38 de 108 respuestas, el **35 %**. La marca siguiente, en el 30 %.",
+            "en": "Tecnotrip appears in 38 of 108 answers, **35%**. The next brand, in 30%."
+          },
+          {
+            "ca": "Per assistent: ChatGPT 19 de 27, Gemini 8, Perplexity 8 i Claude 3.",
+            "es": "Por asistente: ChatGPT 19 de 27, Gemini 8, Perplexity 8 y Claude 3.",
+            "en": "By assistant: ChatGPT 19 of 27, Gemini 8, Perplexity 8 and Claude 3."
+          },
+          {
+            "ca": "Per idioma: castellà 50 %, anglès 28 % i francès 17 %.",
+            "es": "Por idioma: castellano 50 %, inglés 28 % y francés 17 %.",
+            "en": "By language: Spanish 50%, English 28% and French 17%."
+          }
+        ]
+      },
+      "millora": {
+        "ca": "És una sola mesura i ChatGPT concentra la meitat de les mencions. Cal repetir-la per saber si els canvis a la web funcionen.",
+        "es": "Es una sola medición y ChatGPT concentra la mitad de las menciones. Hay que repetirla para saber si los cambios en la web funcionan.",
+        "en": "This is a single measurement, and ChatGPT accounts for half of the mentions. It has to be repeated to find out whether the website changes work."
+      },
+      "eines": {
+        "ca": "Search Console, WordPress i els quatre assistents. Octubre – desembre de 2026.",
+        "es": "Search Console, WordPress y los cuatro asistentes. Octubre – diciembre de 2026.",
+        "en": "Search Console, WordPress and the four assistants. October – December 2026."
+      }
+    },
+    {
+      "id": "ai-automation",
+      "clau": "ia",
+      "antic": "ia-aplicada",
+      "situacio": {
+        "ca": "Una sola persona per a web, email, xarxes, analítica i CRM.",
+        "es": "Una sola persona para web, email, redes, analítica y CRM.",
+        "en": "One person for the website, email, social media, analytics and CRM."
+      },
+      "accions": [
+        {
+          "ca": "15 skills pròpies per a Claude: auditories de GA4, Search Console, mailing i atribució, blog SEO, newsletters, xarxes, segmentació i vídeo, entre d’altres.",
+          "es": "15 skills propias para Claude: auditorías de GA4, Search Console, mailing y atribución, blog SEO, newsletters, redes, segmentación y vídeo, entre otras.",
+          "en": "15 custom skills for Claude: GA4, Search Console, email and attribution audits, SEO blog, newsletters, social media, segmentation and video, among others."
+        },
+        {
+          "ca": "Connexió de Claude amb el CRM i automatització del formulari web amb Make.",
+          "es": "Conexión de Claude con el CRM y automatización del formulario web con Make.",
+          "en": "Claude connected to the CRM, and website form automated with Make."
+        },
+        {
+          "ca": "Disseny d’un sistema de 14 agents, amb nivells d’autonomia i control humà.",
+          "es": "Diseño de un sistema de 14 agentes, con niveles de autonomía y control humano.",
+          "en": "Design of a system of 14 agents, with levels of autonomy and human oversight."
+        }
+      ],
+      "metode": {
+        "titol": {
+          "ca": "Com treballo amb la IA",
+          "es": "Cómo trabajo con la IA",
+          "en": "How I work with AI"
+        },
+        "cap": [
+          {
+            "ca": "Què fa la IA",
+            "es": "Qué hace la IA",
+            "en": "What AI does"
+          },
+          {
+            "ca": "Què faig jo",
+            "es": "Qué hago yo",
+            "en": "What I do"
+          }
+        ],
+        "files": [
+          [
+            {
+              "ca": "Processa exportacions i creua fonts",
+              "es": "Procesa exportaciones y cruza fuentes",
+              "en": "Processes data exports and cross-checks sources"
+            },
+            {
+              "ca": "Defineixo la pregunta i trio la font",
+              "es": "Defino la pregunta y elijo la fuente",
+              "en": "I define the question and choose the source"
+            }
+          ],
+          [
+            {
+              "ca": "Proposa causes i prioritats",
+              "es": "Propone causas y prioridades",
+              "en": "Suggests causes and priorities"
+            },
+            {
+              "ca": "Contrasto els resultats i descarto els que no quadren",
+              "es": "Contrasto los resultados y descarto los que no cuadran",
+              "en": "I check the results and discard those that do not add up"
+            }
+          ],
+          [
+            {
+              "ca": "Escriu esborranys, codi i automatitzacions",
+              "es": "Escribe borradores, código y automatizaciones",
+              "en": "Writes drafts, code and automations"
+            },
+            {
+              "ca": "Provo cada automatització amb casos reals abans d’activar-la",
+              "es": "Pruebo cada automatización con casos reales antes de activarla",
+              "en": "I test every automation with real cases before turning it on"
+            }
+          ]
+        ]
+      },
+      "millora": {
+        "ca": "Encara no he mesurat el temps estalviat, i els 14 agents no estan construïts.",
+        "es": "Todavía no he medido el tiempo ahorrado, y los 14 agentes no están construidos.",
+        "en": "I have not measured the time saved yet, and the 14 agents have not been built."
+      },
+      "eines": {
+        "ca": "Claude, Claude Code i Make. Setembre – desembre de 2026.",
+        "es": "Claude, Claude Code y Make. Septiembre – diciembre de 2026.",
+        "en": "Claude, Claude Code and Make. September – December 2026."
+      }
+    },
+    {
+      "id": "analytics-crm",
+      "clau": "crm",
+      "antic": "mesura-crm",
+      "situacio": {
+        "ca": "GA4 no havia registrat cap lead en 12 mesos i les ofertes es controlaven en fulls d’Excel.",
+        "es": "GA4 no había registrado ningún lead en 12 meses y las ofertas se controlaban en hojas de Excel.",
+        "en": "GA4 had not recorded a single lead in 12 months, and quotes were tracked in Excel sheets."
+      },
+      "accions": [
+        {
+          "ca": "Auditoria de GA4.",
+          "es": "Auditoría de GA4.",
+          "en": "GA4 audit."
+        },
+        {
+          "ca": "Formulari de contacte únic en tres idiomes, amb cinc tipus de consulta i nou camps ocults d’origen.",
+          "es": "Formulario de contacto único en tres idiomas, con cinco tipos de consulta y nueve campos ocultos de origen.",
+          "en": "Single contact form in three languages, with five enquiry types and nine hidden source fields."
+        },
+        {
+          "ca": "Esdeveniment `generate_lead` i clics de telèfon, correu i WhatsApp, amb Tag Manager.",
+          "es": "Evento `generate_lead` y clics de teléfono, correo y WhatsApp, con Tag Manager.",
+          "en": "`generate_lead` event and phone, email and WhatsApp clicks, with Tag Manager."
+        },
+        {
+          "ca": "Enviament automàtic de cada consulta a Zoho CRM amb Make, amb avís si el contacte ja existeix.",
+          "es": "Envío automático de cada consulta a Zoho CRM con Make, con aviso si el contacto ya existe.",
+          "en": "Every enquiry sent automatically to Zoho CRM with Make, with an alert if the contact already exists."
+        },
+        {
+          "ca": "Implantació de Zoho CRM: selecció, pilot, configuració, càrrega de dades i formació.",
+          "es": "Implantación de Zoho CRM: selección, piloto, configuración, carga de datos y formación.",
+          "en": "Zoho CRM rollout: selection, pilot, setup, data loading and training."
+        },
+        {
+          "ca": "Consent Mode v2 i quadre de comandament a Looker Studio.",
+          "es": "Consent Mode v2 y cuadro de mando en Looker Studio.",
+          "en": "Consent Mode v2 and a Looker Studio dashboard."
+        }
+      ],
+      "resultats": {
+        "taula": {
+          "cap": [
+            {
+              "ca": "Abans",
+              "es": "Antes",
+              "en": "Before"
+            },
+            {
+              "ca": "Desembre de 2026",
+              "es": "Diciembre de 2026",
+              "en": "December 2026"
+            }
+          ],
+          "columna": 1,
+          "files": [
+            {
+              "nom": {
+                "ca": "Consultes del formulari web amb origen registrat",
+                "es": "Consultas del formulario web con origen registrado",
+                "en": "Website form enquiries with a recorded source"
+              },
+              "principal": true,
+              "valors": [
+                {
+                  "ca": "Cap",
+                  "es": "Ninguna",
+                  "en": "None"
+                },
+                {
+                  "ca": "Totes",
+                  "es": "Todas",
+                  "en": "All"
+                }
+              ]
+            },
+            {
+              "nom": {
+                "ca": "Empreses al CRM",
+                "es": "Empresas en el CRM",
+                "en": "Companies in the CRM"
+              },
+              "valors": [
+                {
+                  "ca": "Fulls d’Excel",
+                  "es": "Hojas de Excel",
+                  "en": "Excel sheets"
+                },
+                {
+                  "ca": "Més de 6.500",
+                  "es": "Más de 6.500",
+                  "en": "More than 6,500"
+                }
+              ]
+            },
+            {
+              "nom": {
+                "ca": "Oportunitats al CRM",
+                "es": "Oportunidades en el CRM",
+                "en": "Opportunities in the CRM"
+              },
+              "valors": [
+                {
+                  "ca": "Fulls d’Excel",
+                  "es": "Hojas de Excel",
+                  "en": "Excel sheets"
+                },
+                {
+                  "ca": "Més de 400",
+                  "es": "Más de 400",
+                  "en": "More than 400"
+                }
+              ]
+            }
+          ]
+        }
+      },
+      "millora": {
+        "ca": "La majoria de consultes encara entren per correu i no porten origen automàtic.",
+        "es": "La mayoría de las consultas todavía entran por correo y no llevan origen automático.",
+        "en": "Most enquiries still come in by email and carry no automatic source."
+      },
+      "eines": {
+        "ca": "GA4, Tag Manager, Make, Zoho CRM, Looker Studio i WordPress. Octubre – desembre de 2026.",
+        "es": "GA4, Tag Manager, Make, Zoho CRM, Looker Studio y WordPress. Octubre – diciembre de 2026.",
+        "en": "GA4, Tag Manager, Make, Zoho CRM, Looker Studio and WordPress. October – December 2026."
+      }
+    },
+    {
+      "id": "market-research",
+      "clau": "mercats",
+      "antic": "prospeccio-mercats",
+      "situacio": {
+        "ca": "Calia decidir en quins països i per quin canal buscar clients nous.",
+        "es": "Había que decidir en qué países y por qué canal buscar clientes nuevos.",
+        "en": "The company had to decide in which countries and through which channel to look for new customers."
+      },
+      "accions": [
+        {
+          "ca": "Anàlisi de la demanda de cerca per país amb 16 mesos de Search Console.",
+          "es": "Análisis de la demanda de búsqueda por país con 16 meses de Search Console.",
+          "en": "Analysis of search demand by country with 16 months of Search Console data."
+        },
+        {
+          "ca": "Classificació de 35 empreses de Turquia, l’Aràbia Saudita i França.",
+          "es": "Clasificación de 35 empresas de Turquía, Arabia Saudí y Francia.",
+          "en": "Classification of 35 companies in Turkey, Saudi Arabia and France."
+        },
+        {
+          "ca": "Classificació de 264 expositors d’una fira per sector i encaix.",
+          "es": "Clasificación de 264 expositores de una feria por sector y encaje.",
+          "en": "Classification of 264 trade fair exhibitors by sector and fit."
+        },
+        {
+          "ca": "Comparació de la presència de set marques en mitjans del sector durant un any.",
+          "es": "Comparación de la presencia de siete marcas en medios del sector durante un año.",
+          "en": "Comparison of the presence of seven brands in trade media over one year."
+        }
+      ],
+      "resultats": {
+        "llista": [
+          {
+            "ca": "35 empreses: 2 encaixen, 18 són possibles i 15 descartades.",
+            "es": "35 empresas: 2 encajan, 18 son posibles y 15 descartadas.",
+            "en": "35 companies: 2 are a fit, 18 are possible and 15 were ruled out."
+          },
+          {
+            "ca": "Cinc països de l’Amèrica Llatina sumen més de 16.000 impressions a Google; Turquia, l’Aràbia Saudita i els Emirats, unes 1.200. Per als primers, SEO; per als segons, contacte directe.",
+            "es": "Cinco países de América Latina suman más de 16.000 impresiones en Google; Turquía, Arabia Saudí y los Emiratos, unas 1.200. Para los primeros, SEO; para los segundos, contacto directo.",
+            "en": "Five Latin American countries add up to more than 16,000 impressions on Google; Turkey, Saudi Arabia and the Emirates, around 1,200. For the former, SEO; for the latter, direct contact."
+          }
+        ]
+      },
+      "millora": {
+        "ca": "Falta mesurar quantes empreses de la llista responen.",
+        "es": "Falta medir cuántas empresas de la lista responden.",
+        "en": "How many of the companies on the list reply has yet to be measured."
+      },
+      "eines": {
+        "ca": "Search Console i Zoho CRM. Setembre – novembre de 2026.",
+        "es": "Search Console y Zoho CRM. Septiembre – noviembre de 2026.",
+        "en": "Search Console and Zoho CRM. September – November 2026."
+      }
+    }
+  ]
+}

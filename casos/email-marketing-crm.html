@@ -1,145 +1,27 @@
 <!doctype html>
 <html lang="en">
 <head>
-  <meta charset="utf-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
-  <!-- SEO: metadatos en inglés (vista previa internacional). El JS traduce título y descripción al idioma del visitante. -->
-  <title>Email: clean up before you send · Case study · Andrés Roldán Baldó</title>
-  <meta name="description" content="The bounce rate drops from 18.8% to 0.9%, and the click rate from real people doubles.">
-  <meta name="author" content="Andrés Roldán Baldó">
-  <meta name="theme-color" content="#f4e9e1">
-  <link rel="canonical" href="https://andresrb6.github.io/casos/email-marketing-crm.html">
-  <meta property="og:type" content="article">
-  <meta property="og:site_name" content="Andrés Roldán Baldó">
-  <meta property="og:locale" content="en_GB">
-  <meta property="og:url" content="https://andresrb6.github.io/casos/email-marketing-crm.html">
-  <meta property="og:title" content="Email: clean up before you send · Case study">
-  <meta property="og:description" content="The bounce rate drops from 18.8% to 0.9%, and the click rate from real people doubles.">
-  <meta name="twitter:card" content="summary">
-  <link rel="icon" href="../assets/img/favicon.svg" type="image/svg+xml">
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://cdn.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=general-sans@400,500&f[]=clash-display@200,600&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="../assets/css/styles.css">
-  <script>document.documentElement.classList.add("js");</script>
-  <!-- Datos estructurados: este caso de estudio, enlazado a la persona definida en index.html -->
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "CreativeWork",
-    "@id": "https://andresrb6.github.io/casos/email-marketing-crm.html#case",
-    "url": "https://andresrb6.github.io/casos/email-marketing-crm.html",
-    "name": "Email: clean up before you send",
-    "headline": "Email: clean up before you send",
-    "description": "The bounce rate drops from 18.8% to 0.9%, and the click rate from real people doubles.",
-    "genre": "Case study",
-    "inLanguage": "en",
-    "keywords": ["Email marketing", "Deliverability", "Segmentation", "Mailchimp"],
-    "author": { "@type": "Person", "@id": "https://andresrb6.github.io/#person", "name": "Andrés Roldán Baldó" },
-    "sourceOrganization": { "@type": "Organization", "name": "Tecnotrip, S.A." },
-    "isPartOf": { "@id": "https://andresrb6.github.io/#website" }
-  }
-  </script>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Email marketing</title>
+<link rel="canonical" href="https://andresrb6.github.io/en/email-marketing/">
+<noscript><meta http-equiv="refresh" content="0; url=../en/email-marketing/"></noscript>
+<script>
+(function () {
+  var idiomes = ["ca","es","en"];
+  var demanats = [new URLSearchParams(location.search).get("lang")].concat(navigator.languages || [navigator.language]);
+  var tria = demanats.map(function (l) { return String(l).slice(0, 2).toLowerCase(); })
+    .filter(function (l) { return idiomes.indexOf(l) !== -1; })[0] || "en";
+  location.replace("../" + tria + "/email-marketing/");
+})();
+</script>
 </head>
-<!--
-  Pàgina de cas: només canvien data-case i les metadades de dalt.
-  El contingut és a data/casos.json (plantilla: assets/js/case.js).
--->
-<body class="case-page sec-projects" data-case="email-marketing-crm" data-root="../">
-  <!-- Icones funcionals (menú) -->
-  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
-    <symbol id="i-menu" viewBox="0 0 24 24"><path d="M4 7h16M4 12h16M4 17h16" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6L6 18" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"/></symbol>
-  </svg>
-
-  <a class="skip-link" href="#main" data-i18n="ui.skip">Salta al contingut</a>
-
-  <!-- Numbered Section Nav Cards (escriptori) -->
-  <nav class="sidenav" aria-label="Principal" data-i18n-attr="aria-label:ui.navLabel">
-    <ul>
-      <li><a class="navcard sec-about" href="../#about"><span class="sec-index">01</span><span data-i18n="nav.about">Sobre mi</span></a></li>
-      <li><a class="navcard sec-xp" href="../#experience"><span class="sec-index">02</span><span data-i18n="nav.experience">Experiència</span></a></li>
-      <li><a class="navcard sec-projects is-active" aria-current="true" href="../#portfolio"><span class="sec-index">03</span><span data-i18n="nav.portfolio">Projectes</span></a></li>
-      <li><a class="navcard sec-skills" href="../#skills"><span class="sec-index">04</span><span data-i18n="nav.skills">Competències</span></a></li>
-      <li><a class="navcard sec-contact" href="../#contact"><span class="sec-index">05</span><span data-i18n="nav.contact">Contacte</span></a></li>
-    </ul>
-  </nav>
-
-  <div class="page">
-  <header class="site-header" id="top">
-      <a class="brand" href="../#hero" aria-label="Andrés Roldán Baldó"><span class="brand-name">Andrés Roldán</span></a>
-
-      <div class="header-actions">
-        <div class="lang-switch" role="group" aria-label="Idioma" data-i18n-attr="aria-label:ui.langLabel">
-          <button type="button" data-lang="ca" lang="ca" title="Català">CA</button>
-          <button type="button" data-lang="es" lang="es" title="Español">ES</button>
-          <button type="button" data-lang="en" lang="en" title="English">EN</button>
-        </div>
-        <button class="menu-toggle" type="button" aria-controls="drawer" aria-expanded="false" aria-label="Obrir menú" data-i18n-attr="aria-label:ui.openMenu">
-          <svg aria-hidden="true"><use href="#i-menu"/></svg>
-        </button>
-      </div>
-  </header>
-
-  <!-- Mobile drawer -->
-  <div class="drawer-overlay" data-drawer-close hidden></div>
-  <aside class="drawer" id="drawer" aria-hidden="true" aria-label="Menú" tabindex="-1">
-    <div class="drawer-head">
-      <span class="brand-name" aria-hidden="true">Andrés Roldán</span>
-      <button class="drawer-close" type="button" data-drawer-close aria-label="Tancar menú" data-i18n-attr="aria-label:ui.closeMenu">
-        <svg aria-hidden="true"><use href="#i-close"/></svg>
-      </button>
-    </div>
-    <nav aria-label="Mòbil">
-      <ul class="drawer-nav">
-        <li><a class="navcard sec-about" href="../#about"><span class="sec-index">01</span><span data-i18n="nav.about">Sobre mi</span></a></li>
-        <li><a class="navcard sec-xp" href="../#experience"><span class="sec-index">02</span><span data-i18n="nav.experience">Experiència</span></a></li>
-        <li><a class="navcard sec-projects is-active" aria-current="true" href="../#portfolio"><span class="sec-index">03</span><span data-i18n="nav.portfolio">Projectes</span></a></li>
-        <li><a class="navcard sec-skills" href="../#skills"><span class="sec-index">04</span><span data-i18n="nav.skills">Competències</span></a></li>
-        <li><a class="navcard sec-contact" href="../#contact"><span class="sec-index">05</span><span data-i18n="nav.contact">Contacte</span></a></li>
-      </ul>
-    </nav>
-    <div class="drawer-foot">
-      <p class="drawer-label" data-i18n="ui.langLabel">Idioma</p>
-      <div class="lang-switch lang-switch--lg" role="group" aria-label="Idioma" data-i18n-attr="aria-label:ui.langLabel">
-        <button type="button" data-lang="ca" lang="ca">Català</button>
-        <button type="button" data-lang="es" lang="es">Español</button>
-        <button type="button" data-lang="en" lang="en">English</button>
-      </div>
-      <a class="btn btn-block" href="../#contact" data-i18n="hero.ctaContact">Contacte</a>
-    </div>
-  </aside>
-
-  <main id="main">
-    <div id="case-root">
-      <!-- Contenido de respaldo sin JS; case.js lo sustituye -->
-      <div class="container case-container case-fallback">
-        <h1>Email: clean up before you send</h1>
-        <p>The bounce rate drops from 18.8% to 0.9%, and the click rate from real people doubles.</p>
-        <p><a href="../#portfolio">← Projects</a></p>
-      </div>
-    </div>
-  </main>
-
-  <footer class="site-footer">
-    <div class="container footer-inner">
-      <p>© <span id="year">2026</span> Andrés Roldán Baldó</p>
-      <p class="footer-note" data-i18n="ui.footer">Fet a mida · Allotjat a GitHub Pages</p>
-      <a class="to-top" href="#top" data-i18n="ui.toTop">Tornar a dalt ↑</a>
-    </div>
-  </footer>
-  </div>
-
-  <!-- Scroll Progress Bar + comptador de secció -->
-  <div class="progress" aria-hidden="true"><span class="progress-bar"></span></div>
-  <p class="progress-count" aria-hidden="true"><span id="sec-count">03</span>/05</p>
-
-  <script src="../assets/js/content.js"></script>
-  <script src="../assets/js/cases-data.js"></script>
-  <script src="../assets/js/case.js"></script>
-  <script src="../assets/js/main.js"></script>
+<body>
+<h1>Email marketing</h1>
+<ul>
+<li><a href="../ca/email-marketing/" lang="ca">Català</a></li>
+<li><a href="../es/email-marketing/" lang="es">Español</a></li>
+<li><a href="../en/email-marketing/" lang="en">English</a></li>
+</ul>
 </body>
 </html>

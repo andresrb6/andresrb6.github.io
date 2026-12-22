@@ -332,6 +332,7 @@
       }
     ],
     "taula": {
+      "columna": 1,
       "cap": [
         {
           "ca": "Resultats de 2026",

@@ -9,7 +9,7 @@ document.querySelectorAll("[data-clics]").forEach(function (bloc) {
     boto.setAttribute("aria-pressed", nomesReals);
     boto.textContent = estat.boto;
     bloc.classList.toggle("nomes-reals", nomesReals);
-    bloc.querySelector("h3").textContent = estat.titol;
+    bloc.querySelector("h2, h3").textContent = estat.titol;
     bloc.querySelector("[aria-live] p").textContent = estat.text;
   });
 });

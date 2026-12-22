@@ -1,0 +1,68 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Analytics and CRM. Andrés Roldán</title>
+<meta name="description" content="Lead measurement in GA4 and Zoho CRM rollout. Every enquiry from the website form reaches the CRM with its source.">
+<meta name="theme-color" content="#A8C8E6">
+<link rel="icon" href="../../assets/img/favicon.svg" type="image/svg+xml">
+<link rel="preload" href="../../temes/1/lletra/familjen-grotesk.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../temes/1/estils.css">
+<script src="../../temes/1/clics.js" defer></script>
+</head>
+<body>
+<header class="capcalera">
+<a class="nom" href="../#inici">Andrés Roldán</a>
+<nav aria-label="Main">
+<ul class="menu">
+<li><a href="../#projectes">Projects</a></li>
+<li><a href="../#experiencia">Experience</a></li>
+<li><a href="../#eines">Tools</a></li>
+<li><a href="../#contacte">Contact</a></li>
+</ul>
+<ul class="idiomes" aria-label="Language">
+<li><a href="../../ca/analytics-crm/" lang="ca" hreflang="ca"><abbr title="Català">CA</abbr></a></li>
+<li><a href="../../es/analytics-crm/" lang="es" hreflang="es"><abbr title="Español">ES</abbr></a></li>
+<li><a href="../../en/analytics-crm/" lang="en" hreflang="en" aria-current="true"><abbr title="English">EN</abbr></a></li>
+</ul>
+</nav>
+</header>
+<main>
+<article class="destacat projecte">
+<h1>Analytics and CRM</h1>
+<div class="cos">
+<section><h2>Starting point</h2><p>GA4 had not recorded a single lead in 12 months, and quotes were tracked in Excel sheets.</p></section>
+<section><h2>What I did</h2><ol><li>GA4 audit.</li><li>Single contact form in three languages, with five enquiry types and nine hidden source fields.</li><li><code>generate_lead</code> event and phone, email and WhatsApp clicks, with Tag Manager.</li><li>Every enquiry sent automatically to Zoho CRM with Make, with an alert if the contact already exists.</li><li>Zoho CRM rollout: selection, pilot, setup, data loading and training.</li><li>Consent Mode v2 and a Looker Studio dashboard.</li></ol></section>
+<section class="dades"><h2>Results</h2>
+<div class="taula"><table>
+<thead><tr><td></td><th scope="col">Before</th><th scope="col">December 2026</th></tr></thead>
+<tbody>
+<tr class="principal"><th scope="row">Website form enquiries with a recorded source</th><td>None</td><td class="resultat-clau">All</td></tr>
+<tr><th scope="row">Companies in the CRM</th><td>Excel sheets</td><td class="resultat-clau">More than 6,500</td></tr>
+<tr><th scope="row">Opportunities in the CRM</th><td>Excel sheets</td><td class="resultat-clau">More than 400</td></tr>
+</tbody>
+</table></div></section>
+<section><h2>Still to improve</h2><p>Most enquiries still come in by email and carry no automatic source.</p></section>
+<section><h2>Tools and period</h2><p>GA4, Tag Manager, Make, Zoho CRM, Looker Studio and WordPress. October – December 2026.</p></section>
+</div>
+<div class="grafic"><figure class="flux" aria-label="Website form → Tag Manager → GA4, and Website form → Make → Zoho CRM">
+<div class="node origen"><strong>Website form</strong><span>9 hidden fields: UTM, referrer, ga_client_id</span></div>
+<span class="fil" aria-hidden="true"></span><div class="node"><strong>Tag Manager</strong><span>dataLayer</span></div><span class="fil" aria-hidden="true"></span><div class="node final"><strong>GA4</strong><span>generate_lead</span></div>
+<span class="fil" aria-hidden="true"></span><div class="node"><strong>Make</strong><span>webhook and duplicate alert</span></div><span class="fil" aria-hidden="true"></span><div class="node final"><strong>Zoho CRM</strong><span>lead with source</span></div>
+</figure></div>
+</article>
+<nav aria-label="Projects">
+<ul class="veins">
+<li><a href="../ai-automation/"><span>Previous project</span> <strong>AI automation</strong></a></li>
+<li><a href="../market-research/"><span>Next project</span> <strong>Market research</strong></a></li>
+</ul>
+</nav>
+</main>
+
+<footer id="contacte">
+<h2>Contact</h2>
+<ul class="enllacos"><li><a href="mailto:andresroldan.rb6@gmail.com">Email me</a></li><li><a href="https://www.linkedin.com/in/andres-roldan-baldo-marketing-empresa">LinkedIn</a></li><li><a href="../../assets/docs/CV_Andres_Roldan_ES_2026.pdf">Download CV</a></li></ul>
+</footer>
+</body>
+</html>

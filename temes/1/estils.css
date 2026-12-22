@@ -20,7 +20,7 @@
 /* Base */
 html { background: var(--cel); -webkit-text-size-adjust: 100%; container: pagina / inline-size; }
 body { margin: 0; color: var(--marro); font: 400 20px/1.45 "Familjen Grotesk", sans-serif; }
-h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+h1, h2, h3, p, ul, ol, figure { margin: 0; padding: 0; }
 ul { list-style: none; }
 h1, h2, h3 { font-weight: 600; }
 h1 { font-size: clamp(50px, 10.4cqw, 178px); line-height: .9; letter-spacing: -.055em; }
@@ -83,7 +83,14 @@ a { color: inherit; }
 
 .sencera { grid-column: 1 / -1; flex-flow: row wrap; align-items: center; gap: 24px 48px; padding: 32px 36px; }
 .sencera h3 { flex: 1 1 300px; max-width: 15ch; }
-.sencera > div { display: grid; flex: 2 1 460px; gap: 14px; }
+.tram { display: grid; flex: 2 1 460px; gap: 14px; }
+/* Tota la targeta és clicable; només se subratlla el títol. */
+.targeta { position: relative; }
+.targeta a { text-decoration: none; }
+.targeta a::after { content: ""; position: absolute; inset: 0; }
+.targeta:hover a { text-decoration: underline; text-decoration-thickness: .05em; text-underline-offset: .12em; }
+.targeta a:focus-visible { outline: 0; }
+.targeta a:focus-visible::after { outline: 3px solid var(--marro); outline-offset: 4px; }
 
 /* Quadrats */
 .q-marcat { stroke: var(--cel); }
@@ -100,19 +107,46 @@ a { color: inherit; }
 .columnes { display: flex; flex-wrap: wrap; gap: 48px 96px; margin-top: clamp(32px, 4cqw, 56px); }
 .apartats { display: grid; align-content: start; flex: 1 1 360px; gap: 26px; max-width: 48ch; }
 .apartats h3, .grups h3 { margin-bottom: 6px; font-size: 24px; }
-.taula { flex: 2 1 520px; min-width: 0; overflow-x: auto; }
+.dreta { flex: 2 1 520px; min-width: 0; }
+.taula { overflow-x: auto; }
 table { width: 100%; border-collapse: collapse; font-size: clamp(18px, 1.6cqw, 23px); font-variant-numeric: tabular-nums; }
 th { padding: 18px 16px 18px 0; font-weight: 400; text-align: left; }
-td, thead th + th { padding: 18px 0 18px 16px; text-align: right; white-space: nowrap; }
-thead th, thead th + th { padding-top: 0; padding-bottom: 14px; }
-tbody th, td { border-top: 1px solid var(--linia); }
-td:last-child { font-weight: 600; }
-.principal td:last-child { color: var(--rosa); font-size: 1.9em; line-height: 1; letter-spacing: -.03em; }
+td, thead * + th { padding: 18px 0 18px 16px; text-align: right; white-space: nowrap; }
+thead th, thead * + th { padding-top: 0; padding-bottom: 14px; }
+tbody th, tbody td { border-top: 1px solid var(--linia); }
+td.resultat-clau { font-weight: 600; }
+.principal td.resultat-clau { color: var(--rosa); font-size: 1.9em; line-height: 1; letter-spacing: -.03em; }
 .clics-cap { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin: clamp(56px, 6cqw, 88px) 0 24px; }
 .clics-cap > div { flex: 1 1 460px; }
-.clics h3 { font-size: clamp(30px, 3.6cqw, 54px); line-height: 1; letter-spacing: -.04em; }
+.clics h3, .clics h2 { font-size: clamp(30px, 3.6cqw, 54px); line-height: 1; letter-spacing: -.04em; }
 .clics-cap p { max-width: 62ch; min-height: 2.9em; margin-top: 10px; }
 button { min-height: 56px; padding: 0 28px; border: 0; border-radius: 0; background: var(--rosa); color: var(--marro); font: inherit; font-weight: 700; cursor: pointer; }
+
+.veure a, .veins a { display: inline-flex; min-height: 44px; }
+.veure { margin-top: 12px; }
+.veure a { align-items: center; font-weight: 600; text-underline-offset: 6px; }
+
+/* Pàgina de projecte: textos a l'esquerra i resultats a la dreta */
+.projecte { margin-top: 0; }
+.projecte h1 { font-size: clamp(40px, 5.8cqw, 92px); line-height: .95; letter-spacing: -.045em; }
+.cos { display: grid; grid-template-columns: minmax(0, 5fr) minmax(0, 8fr); gap: 26px clamp(48px, 6.6cqw, 96px); margin-top: clamp(32px, 4cqw, 56px); }
+.cos > section { grid-column: 1; max-width: 48ch; }
+.cos > .dades { grid-column: 2; grid-row: 1 / span 5; max-width: none; }
+.cos h2 { margin-bottom: 6px; font-size: 24px; line-height: 1.45; letter-spacing: normal; }
+.cos ol { display: grid; gap: 8px; padding-left: 1.3em; }
+.cos code { font: inherit; }
+.dades > ul { display: grid; gap: 18px; max-width: 48ch; margin-top: 18px; font-size: clamp(20px, 1.8cqw, 26px); line-height: 1.35; }
+.dades strong { color: var(--rosa); font-weight: 600; }
+.dades .taula { margin-top: 18px; }
+.metode td { width: 50%; padding: 18px 16px 18px 0; text-align: left; white-space: normal; vertical-align: top; }
+.metode thead th + th { text-align: left; padding-left: 0; }
+.metode td + td { padding: 18px 0; font-weight: 600; }
+.grafic { margin-top: clamp(56px, 6cqw, 88px); }
+.veins { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 48px; padding: clamp(40px, 4cqw, 56px) var(--marge) 0; }
+.veins a { flex-direction: column; text-decoration: none; }
+.veins strong { font-size: clamp(26px, 2.3cqw, 34px); font-weight: 600; line-height: 1.1; letter-spacing: -.025em; }
+.veins a:hover strong { text-decoration: underline; text-decoration-thickness: .05em; text-underline-offset: .12em; }
+.veins li:last-child { margin-left: auto; text-align: right; }
 
 /* Experiència i eines */
 .experiencia, .eines { padding: var(--aire) var(--marge) 0; }
@@ -135,5 +169,13 @@ footer .enllacos { gap: 15px 32px; font-size: 22px; }
   .targeta { grid-column: 1 / -1; padding: 28px 20px; }
   .flux { grid-template-columns: minmax(0, 1fr); }
   .fil { display: none; }
+  .cos { grid-template-columns: minmax(0, 1fr); }
+  .cos > section, .cos > .dades { grid-area: auto; }
+}
+@container pagina (max-width: 600px) {
+  .dades table { font-size: 17px; }
+  .dades th, .dades td { padding-left: 0; padding-right: 10px; }
+  .dades th:last-child, .dades td:last-child { padding-right: 0; }
+  .dades td, .dades thead th { white-space: normal; }
 }
 @media (prefers-reduced-motion: reduce) { .q-auto { transition: none; } }
