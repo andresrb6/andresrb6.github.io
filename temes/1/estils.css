@@ -1,0 +1,139 @@
+@font-face {
+  font-family: "Familjen Grotesk";
+  src: url("lletra/familjen-grotesk.woff2") format("woff2");
+  font-weight: 400 700;
+  font-display: swap;
+}
+
+:root {
+  --cel: #A8C8E6;
+  --marro: #2F1B15;
+  --rosa: #FF7DB0;
+  --blau-apagat: #7F9DB9;
+  --buit-marro: #614A44;
+  --buit-rosa: #FFB3D1;
+  --linia: #6E5A57;
+  --marge: clamp(20px, 2.8cqw, 40px);
+  --aire: clamp(72px, 9cqw, 136px);
+}
+
+/* Base */
+html { background: var(--cel); -webkit-text-size-adjust: 100%; container: pagina / inline-size; }
+body { margin: 0; color: var(--marro); font: 400 20px/1.45 "Familjen Grotesk", sans-serif; }
+h1, h2, h3, p, ul, figure { margin: 0; padding: 0; }
+ul { list-style: none; }
+h1, h2, h3 { font-weight: 600; }
+h1 { font-size: clamp(50px, 10.4cqw, 178px); line-height: .9; letter-spacing: -.055em; }
+h2 { font-size: clamp(40px, 5.8cqw, 92px); line-height: .95; letter-spacing: -.045em; }
+svg { display: block; width: 100%; height: auto; }
+abbr { text-decoration: none; }
+a { color: inherit; }
+:focus-visible { outline: 3px solid var(--marro); outline-offset: 4px; }
+
+/* Capçalera. Zones clicables de 44 px sense canviar l'alçada de la línia. */
+.capcalera { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 18px 40px; padding: 28px var(--marge); font-size: 18px; }
+.capcalera a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -9px; text-decoration: none; }
+.nom { font-weight: 700; }
+.capcalera nav { display: flex; flex-wrap: wrap; gap: 18px 32px; }
+.menu { display: contents; }
+.menu a { padding-inline: 2px; margin-inline: -2px; }
+.idiomes { display: flex; margin-inline: -10px; }
+.idiomes a { justify-content: center; min-width: 44px; }
+.idiomes [aria-current] abbr { text-decoration: underline; text-underline-offset: 5px; }
+
+.enllacos { display: flex; flex-wrap: wrap; font-weight: 600; }
+.enllacos a { display: inline-flex; align-items: center; min-height: 44px; margin-block: -7.5px; text-underline-offset: 6px; }
+
+/* Inici */
+.inici { padding: clamp(40px, 5.4cqw, 84px) var(--marge) clamp(44px, 5cqw, 76px); }
+.entrada { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 24px 64px; margin-top: clamp(28px, 3.6cqw, 56px); }
+.qui { flex: 1 1 420px; max-width: 30ch; font-size: clamp(22px, 2.1cqw, 32px); line-height: 1.25; }
+.entrada > div { flex: 1 1 340px; max-width: 48ch; }
+.entrada .enllacos { gap: 15px 28px; margin-top: 20px; }
+
+/* Projectes */
+.projectes { padding: clamp(24px, 2.4cqw, 36px) var(--marge) 0; }
+.projectes h2 { margin-bottom: clamp(28px, 3cqw, 44px); }
+.graella { display: grid; grid-template-columns: repeat(12, minmax(0, 1fr)); gap: 12px; }
+.targeta { grid-column: span 4; box-sizing: border-box; display: flex; flex-direction: column; justify-content: space-between; gap: 36px; padding: 36px 32px; background: var(--marro); color: var(--cel); }
+.targeta h3 { font-size: clamp(30px, 2.9cqw, 44px); line-height: 1; letter-spacing: -.035em; }
+.ampla { grid-column: span 8; gap: 44px; padding: 36px; }
+.ampla h3 { flex: 1 1 340px; font-size: clamp(32px, 3.6cqw, 54px); line-height: .98; letter-spacing: -.04em; }
+.cap { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 16px 40px; }
+.cap p { flex: 1 1 280px; max-width: 42ch; }
+
+.clau { gap: 40px; background: var(--rosa); color: var(--marro); }
+.clau .cap p { max-width: 40ch; }
+.resultat { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 32px 40px; }
+.gran { display: flex; flex-direction: column; gap: 18px; }
+.gran strong { font-size: clamp(96px, 11.6cqw, 184px); font-weight: 600; line-height: .78; letter-spacing: -.07em; white-space: nowrap; }
+.blocs { display: flex; flex: 1 1 340px; gap: 24px; max-width: 460px; }
+.blocs figure { display: flex; flex: 1 1 0; flex-direction: column; gap: 10px; font-size: 17px; line-height: 1.3; }
+
+.files { display: grid; gap: 20px; }
+.files li { display: flex; flex-wrap: wrap; justify-content: space-between; row-gap: 7px; }
+.skills { display: grid; gap: 5px; }
+
+.flux { display: grid; grid-template-columns: minmax(0, 5fr) minmax(28px, 1fr) minmax(0, 5fr) minmax(28px, 1fr) minmax(0, 5fr); row-gap: 12px; font-size: 18px; line-height: 1.3; }
+.node { box-sizing: border-box; padding: 18px; border: 2px solid var(--cel); overflow-wrap: break-word; }
+.node strong { display: block; font-size: 22px; font-weight: 600; }
+.origen { grid-row: span 2; display: flex; flex-direction: column; justify-content: center; gap: 6px; }
+.final { background: var(--cel); color: var(--marro); }
+.fil { align-self: center; border-top: 2px solid var(--cel); }
+
+.sencera { grid-column: 1 / -1; flex-flow: row wrap; align-items: center; gap: 24px 48px; padding: 32px 36px; }
+.sencera h3 { flex: 1 1 300px; max-width: 15ch; }
+.sencera > div { display: grid; flex: 2 1 460px; gap: 14px; }
+
+/* Quadrats */
+.q-marcat { stroke: var(--cel); }
+.q-buit { stroke: var(--buit-marro); }
+.clau .q-marcat { stroke: var(--marro); }
+.clau .q-buit { stroke: var(--buit-rosa); }
+.q-clau { stroke: var(--rosa); }
+.q-auto { stroke: var(--blau-apagat); transition: opacity .9s; }
+.nomes-reals .q-auto { opacity: .1; }
+
+/* Projecte destacat */
+.destacat { margin-top: var(--aire); padding: clamp(64px, 7cqw, 104px) var(--marge); background: var(--marro); color: var(--cel); }
+.destacat :focus-visible { outline-color: var(--rosa); }
+.columnes { display: flex; flex-wrap: wrap; gap: 48px 96px; margin-top: clamp(32px, 4cqw, 56px); }
+.apartats { display: grid; align-content: start; flex: 1 1 360px; gap: 26px; max-width: 48ch; }
+.apartats h3, .grups h3 { margin-bottom: 6px; font-size: 24px; }
+.taula { flex: 2 1 520px; min-width: 0; overflow-x: auto; }
+table { width: 100%; border-collapse: collapse; font-size: clamp(18px, 1.6cqw, 23px); font-variant-numeric: tabular-nums; }
+th { padding: 18px 16px 18px 0; font-weight: 400; text-align: left; }
+td, thead th + th { padding: 18px 0 18px 16px; text-align: right; white-space: nowrap; }
+thead th, thead th + th { padding-top: 0; padding-bottom: 14px; }
+tbody th, td { border-top: 1px solid var(--linia); }
+td:last-child { font-weight: 600; }
+.principal td:last-child { color: var(--rosa); font-size: 1.9em; line-height: 1; letter-spacing: -.03em; }
+.clics-cap { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 20px 48px; margin: clamp(56px, 6cqw, 88px) 0 24px; }
+.clics-cap > div { flex: 1 1 460px; }
+.clics h3 { font-size: clamp(30px, 3.6cqw, 54px); line-height: 1; letter-spacing: -.04em; }
+.clics-cap p { max-width: 62ch; min-height: 2.9em; margin-top: 10px; }
+button { min-height: 56px; padding: 0 28px; border: 0; border-radius: 0; background: var(--rosa); color: var(--marro); font: inherit; font-weight: 700; cursor: pointer; }
+
+/* Experiència i eines */
+.experiencia, .eines { padding: var(--aire) var(--marge) 0; }
+.experiencia h2, .eines h2 { margin-bottom: clamp(32px, 4cqw, 56px); }
+.experiencia li { display: flex; flex-wrap: wrap; gap: 8px 48px; padding: 28px 0; border-top: 2px solid var(--marro); }
+.experiencia li > div { flex: 3 1 320px; }
+.experiencia h3 { font-size: clamp(26px, 2.3cqw, 34px); line-height: 1.1; letter-spacing: -.025em; }
+.experiencia h3 + p { margin-top: 6px; }
+.experiencia li > p { flex: 1 1 262px; }
+.experiencia li > p:last-child { flex: 4 1 360px; max-width: 56ch; }
+.grups { display: grid; grid-template-columns: repeat(auto-fit, minmax(270px, 1fr)); gap: 32px 40px; }
+.grups h3 { letter-spacing: -.02em; }
+
+/* Contacte */
+footer { display: flex; flex-wrap: wrap; align-items: flex-end; justify-content: space-between; gap: 40px; padding: var(--aire) var(--marge) 40px; }
+footer h2 { font-size: clamp(48px, 8.4cqw, 132px); line-height: .9; letter-spacing: -.05em; }
+footer .enllacos { gap: 15px 32px; font-size: 22px; }
+
+@container pagina (max-width: 1000px) {
+  .targeta { grid-column: 1 / -1; padding: 28px 20px; }
+  .flux { grid-template-columns: minmax(0, 1fr); }
+  .fil { display: none; }
+}
+@media (prefers-reduced-motion: reduce) { .q-auto { transition: none; } }
